@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#143e36" />
+    <title>寫跡｜寫作歷程手記</title>
+    <link rel="icon" href="./assets/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <a href="#main" class="skip">跳至主要內容</a>
+    <header class="top">
+      <div class="bar">
+        <a class="brand" href="#student"
+          ><img src="./assets/mark.svg" width="38" height="38" alt="" /><strong>寫跡</strong
+          ><span>寫作歷程手記</span></a
+        >
+        <nav aria-label="主選單">
+          <a href="#student">學生寫作</a><a href="#teacher">老師檢視</a><a href="#help">使用說明</a>
+        </nav>
+        <button id="theme" class="square" aria-label="切換深色模式"></button>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <section id="student" hidden>
+        <div class="hero">
+          <div class="hero-copy">
+            <h1>寫作工作室</h1>
+            <p>從第一個字到最後一次修訂，留下文章成形的過程。</p>
+            <button class="light-btn" data-demo>
+              載入示範資料 <span aria-hidden="true">↗</span>
+            </button>
+          </div>
+          <canvas id="notebook" width="880" height="416" aria-hidden="true"></canvas>
+        </div>
+        <div class="workspace">
+          <article class="panel editor">
+            <div class="panel-head">
+              <h2><i data-icon="pen"></i>文章編輯器</h2>
+              <span class="save" id="save" role="status">準備中</span>
+            </div>
+            <div class="paper">
+              <label class="sr" for="title">文章標題</label
+              ><input id="title" placeholder="未命名文章" autocomplete="off" /><label
+                class="sr"
+                for="essay"
+                >文章內文</label
+              ><textarea
+                id="essay"
+                placeholder="在這裡寫下第一段文字……"
+                spellcheck="false"
+              ></textarea>
+            </div>
+            <div class="paper-foot">
+              <span id="count"></span
+              ><button class="text-btn" id="preview"><i data-icon="history"></i>我的歷程</button>
+            </div>
+            <div class="exports">
+              <button class="primary" id="export"><i data-icon="download"></i>匯出歷程檔</button
+              ><button id="plain">匯出純文字</button>
+            </div>
+          </article>
+          <aside class="side">
+            <section class="panel" id="task-card">
+              <div class="panel-head"><h2>作業規範卡</h2></div>
+              <div class="side-body">
+                <div id="task-rules"></div>
+                <button id="open-task">從作業檔開始新草稿</button>
+                <input type="file" id="task-file" accept=".xiezhi-task.json,.json" hidden />
+              </div>
+            </section>
+            <section class="panel">
+              <div class="panel-head">
+                <h2><i data-icon="folder"></i>我的草稿</h2>
+                <button class="small" id="new"><i data-icon="plus"></i>新增</button>
+              </div>
+              <div id="drafts" class="drafts"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-head">
+                <h2><i data-icon="tag"></i>AI 使用聲明</h2>
+                <span class="quantity" id="ai-count">0 筆</span>
+              </div>
+              <div class="side-body">
+                <p>記下使用的工具與用途，讓老師了解你如何完成文章。</p>
+                <div id="student-ai"></div>
+                <button id="declare"><i data-icon="plus"></i>新增聲明</button>
+              </div>
+            </section>
+            <div class="privacy">
+              <i data-icon="lock"></i>
+              <p><strong>只儲存在這台裝置</strong><br />由你決定何時匯出與分享。</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+      <section id="teacher" hidden>
+        <div class="page-title">
+          <div>
+            <h1>老師檢視</h1>
+            <p>開啟學生分享的歷程檔，一起回看文章如何成形。</p>
+          </div>
+          <div class="actions">
+            <button id="create-task">建立作業</button>
+            <button data-demo>載入示範資料</button
+            ><button class="primary" id="pick"><i data-icon="folder"></i>開啟歷程檔</button>
+          </div>
+        </div>
+        <input
+          type="file"
+          id="files"
+          class="sr"
+          tabindex="-1"
+          multiple
+          accept=".json,.xiezhi.json"
+        />
+        <div class="switches" aria-label="檢視方式">
+          <button id="detail-tab">單篇歷程</button><button id="class-tab">全班總覽</button>
+        </div>
+        <div id="review"></div>
+        <div id="drop">也可以將一個或多個 .xiezhi.json 歷程檔拖曳到這裡</div>
+      </section>
+      <section id="help" hidden>
+        <div class="page-title">
+          <div>
+            <h1>使用說明</h1>
+            <p>寫跡提供師生討論寫作過程時，可以一起檢視的紀錄。</p>
+          </div>
+        </div>
+        <article class="panel guide">
+          <h2>從寫作到分享</h2>
+          <p>
+            在「學生寫作」新增草稿、撰寫文章，並隨時補充 AI
+            使用聲明。「我的歷程」會顯示老師收到檔案後看到的相同內容。匯出歷程檔後，由你自行交給老師；也可以只交純文字。
+          </p>
+          <h2>這台裝置記錄了什麼？</h2>
+          <p>
+            內文每次插入、刪除、取代的位置、文字與時間，以及文內複製、貼上、剪下、復原、重做、編輯器焦點和寫作時段。中文輸入法只保留選字完成後的文字。刪去的原文與曾貼入的內容也會隨歷程分享。
+          </p>
+          <p>
+            草稿和主題設定儲存在此瀏覽器。首次載入完成後可離線使用，沒有帳號或上傳功能。清除網站資料會移除本機草稿，重要文章請先匯出。
+          </p>
+          <h2>作業規範怎麼用？</h2>
+          <p>
+            老師在「建立作業」設定截止日和各項 AI
+            用途，再匯出作業檔。學生用規範卡開啟檔案，會建立一篇新草稿。規範與聲明隨歷程檔交付，檢視端依每筆聲明的用途顯示對應規範。
+          </p>
+          <h2>如何閱讀歷程？</h2>
+          <p>
+            每個有內文編輯的連續時段計一次。離開編輯器、結束寫作或相鄰事件間隔達 30
+            分鐘後，下次編輯另計一段。只開啟草稿不計時段。有效時間加總有焦點的事件間隔，每段最多一分鐘，達
+            30
+            分鐘的間隔略去。跨天以臺灣日期計。重播按寫作時間播放，可調速度或跳至指定事件。輸入與貼上字元都是歷次新增量，包含空白與換行；修訂次數計算有移除或取代文字的操作。失焦只表示游標離開了編輯器。
+          </p>
+          <p>
+            文內搬移依這篇曾複製或剪下的完整相同文字辨識；其次比對先前刪除的文字，其餘列為外部貼上，包括自己的筆記。相同文字可能來自不同地方，舊檔也可能缺少複製紀錄。
+          </p>
+          <p>
+            段落以非空白行計。段內每次刪除或取代計一次刪改，包含錯字修正，略過剪下、復原及重做。整段剪貼沿用該段歷史。外部貼上後的修改次數依原位置仍保留的範圍計算。
+          </p>
+          <h2>完整性檢查的範圍</h2>
+          <p>
+            每筆事件與前一筆摘要串成 SHA-256
+            雜湊鏈，封存摘要涵蓋標題、定稿、聲明及隨附的作業規範。檢視時會重算摘要，並確認重播能重建定稿。檢查通過表示檔案內部一致，無法證明作者身分或來源。
+          </p>
+          <p id="limits">
+            使用修改過的程式可以另造一條完整的鏈；沒有受信任伺服器或外部簽章時，寫跡無法辨別。逐字抄打
+            AI 文字也可能呈現一次寫完的軌跡。這些情形適合詢問寫作背景，無法單憑紀錄判定代寫。
+          </p>
+          <h2>研究背景</h2>
+          <p>
+            Liang 等人發現，受測的 AI
+            文字偵測器較常誤判非英語母語者的英文作文。寫跡呈現寫作證據，供師生對話。
+          </p>
+          <p lang="en">
+            Liang et al. “GPT detectors are biased against non-native English writers.”
+            <em>Patterns</em>, 2023. DOI 10.1016/j.patter.2023.100779.
+          </p>
+        </article>
+      </section>
+    </main>
+    <footer>
+      <span>寫跡</span><span>寫作歷程手記</span
+      ><span id="offline" role="status">正在準備離線使用</span>
+    </footer>
+    <dialog id="ai-dialog">
+      <form id="ai-form">
+        <div class="panel-head">
+          <h2>新增 AI 使用聲明</h2>
+          <button type="button" class="square" id="cancel" aria-label="關閉">×</button>
+        </div>
+        <div class="fields">
+          <label>工具名稱<input name="tool" required placeholder="例如 ChatGPT" /></label
+          ><label
+            >使用用途<select name="purpose">
+              <option>找資料</option>
+              <option>修文法</option>
+              <option>翻譯</option>
+              <option>產生草稿</option>
+              <option>其他</option>
+            </select></label
+          >
+          <p id="purpose-rule" aria-live="polite"></p>
+          <label>補充說明（選填）<textarea name="note" rows="3"></textarea></label
+          ><button class="primary">儲存聲明</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog id="task-dialog">
+      <form id="task-form">
+        <div class="panel-head">
+          <h2>建立作業</h2>
+          <button type="button" id="close-task" class="square" aria-label="關閉">×</button>
+        </div>
+        <div class="fields">
+          <label>作業名稱<input name="title" required /></label
+          ><label>截止日期<input type="date" name="due" required /></label>
+          <fieldset id="policy-fields"><legend>各項 AI 使用規範</legend></fieldset>
+          <label>給學生的補充說明<textarea name="note" rows="2"></textarea></label>
+          <button id="save-task" class="primary">匯出作業檔</button>
+        </div>
+      </form>
+    </dialog>
+    <div id="notice" role="status" aria-live="polite"></div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

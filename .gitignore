@@ -1,0 +1,6 @@
+/local-history.git/
+/node_modules/
+.DS_Store
+/SPEC.md
+/REVIEW-*.md
+/.work/
