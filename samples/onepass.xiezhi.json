@@ -1,0 +1,5000 @@
+{
+  "version": 1,
+  "id": "onepass",
+  "title": "雨後的操場",
+  "text": "雨停的時候，操場上最先出現的是掃水的推車。輪子推過跑道，兩道窄窄的乾線留在紅色地面上。我從看台走下去才看出，那些線並沒有通往排水孔，而是先把水聚到一個比較低的彎角。第一次看見這個動作，我還以為推車的人走錯了方向，把水又往操場裡送。\n\n管理員讓我站在白線旁邊看。我蹲下來才發現白線邊緣有一小塊翹起的膠皮，水流碰到它就向外分開。他說上一場比賽有人在這裡滑了一步，所以現在會先來巡一圈。我在筆記本上把原來的大箭頭擦掉，改畫三個小箭頭。一條標在推車前面，一條標在翹起的地方，還有一條留給可能跑過來的人。\n\n這次觀察的聲音也讓我意外。遠處聽起來是一整片刷刷聲，近一點才知道每一次轉向之前都有很短的停頓。跑步的人經過時推車會停，球從看台滾下來時也會停。有個孩子想跨過水堆，管理員沒有叫住他，只用推車把水慢慢推向另一側。孩子踩在剛露出來的地面上，回頭看了一眼就繼續往前跑。\n\n回家路上我想起自己每星期都在這裡跑兩圈，卻說不出排水孔在哪裡。有人讓場地恢復成我熟悉的樣子，我就把那個熟悉當成地面的本來面貌。上課時老師要我們想一件平常不會被寫進校園導覽的工作，我現在會帶同學在雨後多等一下。看到推車的人停下來的時候，也可以看看是誰正準備經過。\n\n我坐回看台，鞋底沾著幾顆紅色的碎屑。乾掉的地方逐漸連在一起，剛才的三個箭頭已經無法從地面上辨認。幸好筆記還在，我可以記得一條看起來平坦的跑道曾經在哪裡有一點阻力。下次遇到只寫著場地開放的告示，我大概會先想到那個停頓，再想到我自己的第一步。我也想知道下一場雨落下之前，那塊翹起的膠皮有沒有機會被好好補上。",
+  "synthetic": true,
+  "log": [
+    {
+      "type": "start",
+      "at": 1788746700600
+    },
+    {
+      "type": "focus",
+      "at": 1788746701200
+    },
+    {
+      "type": "edit",
+      "at": 1788746702585,
+      "pos": 0,
+      "removed": "",
+      "added": "雨",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746704703,
+      "pos": 1,
+      "removed": "",
+      "added": "停的",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746707174,
+      "pos": 3,
+      "removed": "",
+      "added": "時",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746708602,
+      "pos": 4,
+      "removed": "",
+      "added": "候，",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746710647,
+      "pos": 6,
+      "removed": "",
+      "added": "操場",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746713097,
+      "pos": 8,
+      "removed": "",
+      "added": "上",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746715500,
+      "pos": 9,
+      "removed": "",
+      "added": "最",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746717524,
+      "pos": 10,
+      "removed": "",
+      "added": "先出",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746719125,
+      "pos": 12,
+      "removed": "",
+      "added": "現",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746719667,
+      "pos": 13,
+      "removed": "",
+      "added": "的",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746722098,
+      "pos": 14,
+      "removed": "",
+      "added": "是",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746723662,
+      "pos": 15,
+      "removed": "",
+      "added": "掃",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746726283,
+      "pos": 16,
+      "removed": "",
+      "added": "水",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746727181,
+      "pos": 17,
+      "removed": "",
+      "added": "的推",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746729600,
+      "pos": 19,
+      "removed": "",
+      "added": "車",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746732240,
+      "pos": 20,
+      "removed": "",
+      "added": "。輪",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746733097,
+      "pos": 22,
+      "removed": "",
+      "added": "子推",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746735743,
+      "pos": 24,
+      "removed": "",
+      "added": "過",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746748206,
+      "pos": 25,
+      "removed": "",
+      "added": "跑道",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746749665,
+      "pos": 27,
+      "removed": "",
+      "added": "，",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746750953,
+      "pos": 28,
+      "removed": "",
+      "added": "兩",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746752570,
+      "pos": 29,
+      "removed": "",
+      "added": "道",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746753200,
+      "pos": 30,
+      "removed": "",
+      "added": "窄窄",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746753719,
+      "pos": 32,
+      "removed": "",
+      "added": "的",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746754931,
+      "pos": 33,
+      "removed": "",
+      "added": "乾",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746757152,
+      "pos": 34,
+      "removed": "",
+      "added": "線",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746758266,
+      "pos": 35,
+      "removed": "",
+      "added": "留",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746759837,
+      "pos": 36,
+      "removed": "",
+      "added": "在",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746760965,
+      "pos": 37,
+      "removed": "",
+      "added": "紅",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746762238,
+      "pos": 38,
+      "removed": "",
+      "added": "色",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746762940,
+      "pos": 39,
+      "removed": "",
+      "added": "地",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746764915,
+      "pos": 40,
+      "removed": "",
+      "added": "面",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746767415,
+      "pos": 41,
+      "removed": "",
+      "added": "上",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746769764,
+      "pos": 42,
+      "removed": "",
+      "added": "。我",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746771102,
+      "pos": 44,
+      "removed": "",
+      "added": "從",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746772121,
+      "pos": 45,
+      "removed": "",
+      "added": "看台",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746773121,
+      "pos": 47,
+      "removed": "",
+      "added": "走",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746775346,
+      "pos": 48,
+      "removed": "",
+      "added": "下",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746777224,
+      "pos": 49,
+      "removed": "",
+      "added": "去",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746779495,
+      "pos": 50,
+      "removed": "",
+      "added": "才看",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746780635,
+      "pos": 52,
+      "removed": "",
+      "added": "出，",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746782480,
+      "pos": 54,
+      "removed": "",
+      "added": "那",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746784130,
+      "pos": 55,
+      "removed": "",
+      "added": "些",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746785229,
+      "pos": 56,
+      "removed": "",
+      "added": "線",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746786405,
+      "pos": 57,
+      "removed": "",
+      "added": "並",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746788118,
+      "pos": 58,
+      "removed": "",
+      "added": "沒",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746790028,
+      "pos": 59,
+      "removed": "",
+      "added": "有",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746791067,
+      "pos": 60,
+      "removed": "",
+      "added": "通",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746792319,
+      "pos": 61,
+      "removed": "",
+      "added": "往",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746794244,
+      "pos": 62,
+      "removed": "",
+      "added": "排",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746796270,
+      "pos": 63,
+      "removed": "",
+      "added": "水",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746798105,
+      "pos": 64,
+      "removed": "",
+      "added": "孔",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746800201,
+      "pos": 65,
+      "removed": "",
+      "added": "，",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746807028,
+      "pos": 66,
+      "removed": "",
+      "added": "而",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746822535,
+      "pos": 67,
+      "removed": "",
+      "added": "是先",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746838274,
+      "pos": 69,
+      "removed": "",
+      "added": "把",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746840111,
+      "pos": 70,
+      "removed": "",
+      "added": "水",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746842281,
+      "pos": 71,
+      "removed": "",
+      "added": "聚到",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746843188,
+      "pos": 73,
+      "removed": "",
+      "added": "一",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746845452,
+      "pos": 74,
+      "removed": "",
+      "added": "個比",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746846869,
+      "pos": 76,
+      "removed": "",
+      "added": "較低",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746849019,
+      "pos": 78,
+      "removed": "",
+      "added": "的",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746851610,
+      "pos": 79,
+      "removed": "",
+      "added": "彎角",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746853966,
+      "pos": 81,
+      "removed": "",
+      "added": "。",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746855827,
+      "pos": 82,
+      "removed": "",
+      "added": "第",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746857957,
+      "pos": 83,
+      "removed": "",
+      "added": "一",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746859056,
+      "pos": 84,
+      "removed": "",
+      "added": "次",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746860432,
+      "pos": 85,
+      "removed": "",
+      "added": "看見",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746862977,
+      "pos": 87,
+      "removed": "",
+      "added": "這",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746863567,
+      "pos": 88,
+      "removed": "",
+      "added": "個",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746865566,
+      "pos": 89,
+      "removed": "",
+      "added": "動",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746867882,
+      "pos": 90,
+      "removed": "",
+      "added": "作",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746869663,
+      "pos": 91,
+      "removed": "",
+      "added": "，我",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746871881,
+      "pos": 93,
+      "removed": "",
+      "added": "還",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746874036,
+      "pos": 94,
+      "removed": "",
+      "added": "以",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746876100,
+      "pos": 95,
+      "removed": "",
+      "added": "為",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746877765,
+      "pos": 96,
+      "removed": "",
+      "added": "推",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746878707,
+      "pos": 97,
+      "removed": "",
+      "added": "車",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746879362,
+      "pos": 98,
+      "removed": "",
+      "added": "的",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746881662,
+      "pos": 99,
+      "removed": "",
+      "added": "人",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746882339,
+      "pos": 100,
+      "removed": "",
+      "added": "走錯",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746884805,
+      "pos": 102,
+      "removed": "",
+      "added": "了",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746885352,
+      "pos": 103,
+      "removed": "",
+      "added": "方",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746885840,
+      "pos": 104,
+      "removed": "",
+      "added": "向",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746886337,
+      "pos": 105,
+      "removed": "",
+      "added": "，",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746888031,
+      "pos": 106,
+      "removed": "",
+      "added": "把水",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746888710,
+      "pos": 108,
+      "removed": "",
+      "added": "又往",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746889986,
+      "pos": 110,
+      "removed": "",
+      "added": "操",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746892423,
+      "pos": 111,
+      "removed": "",
+      "added": "場",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746894041,
+      "pos": 112,
+      "removed": "",
+      "added": "裡",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746896364,
+      "pos": 113,
+      "removed": "",
+      "added": "送",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746898612,
+      "pos": 114,
+      "removed": "",
+      "added": "。",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746899757,
+      "pos": 115,
+      "removed": "",
+      "added": "\n",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746900643,
+      "pos": 116,
+      "removed": "",
+      "added": "\n",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746901698,
+      "pos": 117,
+      "removed": "",
+      "added": "管",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746919719,
+      "pos": 118,
+      "removed": "",
+      "added": "理",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746928916,
+      "pos": 119,
+      "removed": "",
+      "added": "員",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746949329,
+      "pos": 120,
+      "removed": "",
+      "added": "讓",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746950449,
+      "pos": 121,
+      "removed": "",
+      "added": "我",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746951666,
+      "pos": 122,
+      "removed": "",
+      "added": "站",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746953464,
+      "pos": 123,
+      "removed": "",
+      "added": "在白",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746954503,
+      "pos": 125,
+      "removed": "",
+      "added": "線",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746955939,
+      "pos": 126,
+      "removed": "",
+      "added": "旁",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746957976,
+      "pos": 127,
+      "removed": "",
+      "added": "邊",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746960018,
+      "pos": 128,
+      "removed": "",
+      "added": "看",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746961533,
+      "pos": 129,
+      "removed": "",
+      "added": "。",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746962101,
+      "pos": 130,
+      "removed": "",
+      "added": "我",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746964582,
+      "pos": 131,
+      "removed": "",
+      "added": "蹲",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746965692,
+      "pos": 132,
+      "removed": "",
+      "added": "下",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746967691,
+      "pos": 133,
+      "removed": "",
+      "added": "來",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746969615,
+      "pos": 134,
+      "removed": "",
+      "added": "才",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746971172,
+      "pos": 135,
+      "removed": "",
+      "added": "發",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746972862,
+      "pos": 136,
+      "removed": "",
+      "added": "現",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746973609,
+      "pos": 137,
+      "removed": "",
+      "added": "白線",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746974409,
+      "pos": 139,
+      "removed": "",
+      "added": "邊",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746976202,
+      "pos": 140,
+      "removed": "",
+      "added": "緣",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746994027,
+      "pos": 141,
+      "removed": "",
+      "added": "有",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746995533,
+      "pos": 142,
+      "removed": "",
+      "added": "一",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746997648,
+      "pos": 143,
+      "removed": "",
+      "added": "小",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788746999744,
+      "pos": 144,
+      "removed": "",
+      "added": "塊",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747000537,
+      "pos": 145,
+      "removed": "",
+      "added": "翹起",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747002175,
+      "pos": 147,
+      "removed": "",
+      "added": "的",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747004054,
+      "pos": 148,
+      "removed": "",
+      "added": "膠",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747005914,
+      "pos": 149,
+      "removed": "",
+      "added": "皮，",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747007703,
+      "pos": 151,
+      "removed": "",
+      "added": "水",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747009881,
+      "pos": 152,
+      "removed": "",
+      "added": "流",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747011172,
+      "pos": 153,
+      "removed": "",
+      "added": "碰到",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747013116,
+      "pos": 155,
+      "removed": "",
+      "added": "它",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747014693,
+      "pos": 156,
+      "removed": "",
+      "added": "就",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747016131,
+      "pos": 157,
+      "removed": "",
+      "added": "向",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747017722,
+      "pos": 158,
+      "removed": "",
+      "added": "外",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747018838,
+      "pos": 159,
+      "removed": "",
+      "added": "分",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747020883,
+      "pos": 160,
+      "removed": "",
+      "added": "開",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747022373,
+      "pos": 161,
+      "removed": "",
+      "added": "。",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747024496,
+      "pos": 162,
+      "removed": "",
+      "added": "他",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747026216,
+      "pos": 163,
+      "removed": "",
+      "added": "說",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747027481,
+      "pos": 164,
+      "removed": "",
+      "added": "上",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747041330,
+      "pos": 165,
+      "removed": "",
+      "added": "一",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747043500,
+      "pos": 166,
+      "removed": "",
+      "added": "場",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747045975,
+      "pos": 167,
+      "removed": "",
+      "added": "比",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747046999,
+      "pos": 168,
+      "removed": "",
+      "added": "賽",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747047544,
+      "pos": 169,
+      "removed": "",
+      "added": "有",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747049486,
+      "pos": 170,
+      "removed": "",
+      "added": "人",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747065349,
+      "pos": 171,
+      "removed": "",
+      "added": "在",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747066656,
+      "pos": 172,
+      "removed": "",
+      "added": "這",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747068368,
+      "pos": 173,
+      "removed": "",
+      "added": "裡滑",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747069985,
+      "pos": 175,
+      "removed": "",
+      "added": "了",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747072279,
+      "pos": 176,
+      "removed": "",
+      "added": "一",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747074798,
+      "pos": 177,
+      "removed": "",
+      "added": "步",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747075626,
+      "pos": 178,
+      "removed": "",
+      "added": "，所",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747076127,
+      "pos": 180,
+      "removed": "",
+      "added": "以",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747078689,
+      "pos": 181,
+      "removed": "",
+      "added": "現",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747079684,
+      "pos": 182,
+      "removed": "",
+      "added": "在",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747080188,
+      "pos": 183,
+      "removed": "",
+      "added": "會",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747081253,
+      "pos": 184,
+      "removed": "",
+      "added": "先",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747083179,
+      "pos": 185,
+      "removed": "",
+      "added": "來",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747084138,
+      "pos": 186,
+      "removed": "",
+      "added": "巡一",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747085782,
+      "pos": 188,
+      "removed": "",
+      "added": "圈",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747086251,
+      "pos": 189,
+      "removed": "",
+      "added": "。",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747087629,
+      "pos": 190,
+      "removed": "",
+      "added": "我在",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747089464,
+      "pos": 192,
+      "removed": "",
+      "added": "筆",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747090680,
+      "pos": 193,
+      "removed": "",
+      "added": "記",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747091873,
+      "pos": 194,
+      "removed": "",
+      "added": "本",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747094359,
+      "pos": 195,
+      "removed": "",
+      "added": "上",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747096790,
+      "pos": 196,
+      "removed": "",
+      "added": "把",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747099122,
+      "pos": 197,
+      "removed": "",
+      "added": "原",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747100847,
+      "pos": 198,
+      "removed": "",
+      "added": "來",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747103113,
+      "pos": 199,
+      "removed": "",
+      "added": "的",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747103876,
+      "pos": 200,
+      "removed": "",
+      "added": "大箭",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747106356,
+      "pos": 202,
+      "removed": "",
+      "added": "頭擦",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747108677,
+      "pos": 204,
+      "removed": "",
+      "added": "掉",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747110251,
+      "pos": 205,
+      "removed": "",
+      "added": "，改",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747112042,
+      "pos": 207,
+      "removed": "",
+      "added": "畫",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747112950,
+      "pos": 208,
+      "removed": "",
+      "added": "三",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747113947,
+      "pos": 209,
+      "removed": "",
+      "added": "個",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747115045,
+      "pos": 210,
+      "removed": "",
+      "added": "小",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747117480,
+      "pos": 211,
+      "removed": "",
+      "added": "箭",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747118360,
+      "pos": 212,
+      "removed": "",
+      "added": "頭。",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747143019,
+      "pos": 214,
+      "removed": "",
+      "added": "一",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747143560,
+      "pos": 215,
+      "removed": "",
+      "added": "條",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747145242,
+      "pos": 216,
+      "removed": "",
+      "added": "標",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747146133,
+      "pos": 217,
+      "removed": "",
+      "added": "在",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747156490,
+      "pos": 218,
+      "removed": "",
+      "added": "推",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747157998,
+      "pos": 219,
+      "removed": "",
+      "added": "車",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747160075,
+      "pos": 220,
+      "removed": "",
+      "added": "前",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747161517,
+      "pos": 221,
+      "removed": "",
+      "added": "面",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747163336,
+      "pos": 222,
+      "removed": "",
+      "added": "，一",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747164456,
+      "pos": 224,
+      "removed": "",
+      "added": "條",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747165601,
+      "pos": 225,
+      "removed": "",
+      "added": "標",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747167863,
+      "pos": 226,
+      "removed": "",
+      "added": "在翹",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747169830,
+      "pos": 228,
+      "removed": "",
+      "added": "起",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747170338,
+      "pos": 229,
+      "removed": "",
+      "added": "的",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747172303,
+      "pos": 230,
+      "removed": "",
+      "added": "地方",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747174745,
+      "pos": 232,
+      "removed": "",
+      "added": "，",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747176252,
+      "pos": 233,
+      "removed": "",
+      "added": "還",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747176868,
+      "pos": 234,
+      "removed": "",
+      "added": "有",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747178045,
+      "pos": 235,
+      "removed": "",
+      "added": "一",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747179235,
+      "pos": 236,
+      "removed": "",
+      "added": "條",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747181074,
+      "pos": 237,
+      "removed": "",
+      "added": "留",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747181686,
+      "pos": 238,
+      "removed": "",
+      "added": "給",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747182563,
+      "pos": 239,
+      "removed": "",
+      "added": "可能",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747201492,
+      "pos": 241,
+      "removed": "",
+      "added": "跑",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747202426,
+      "pos": 242,
+      "removed": "",
+      "added": "過來",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747203497,
+      "pos": 244,
+      "removed": "",
+      "added": "的人",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747205421,
+      "pos": 246,
+      "removed": "",
+      "added": "。",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747207482,
+      "pos": 247,
+      "removed": "",
+      "added": "\n\n",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747208908,
+      "pos": 249,
+      "removed": "",
+      "added": "這",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747211471,
+      "pos": 250,
+      "removed": "",
+      "added": "次",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747212471,
+      "pos": 251,
+      "removed": "",
+      "added": "觀",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747213720,
+      "pos": 252,
+      "removed": "",
+      "added": "察",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747225705,
+      "pos": 253,
+      "removed": "",
+      "added": "的聲",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747226243,
+      "pos": 255,
+      "removed": "",
+      "added": "音",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747228110,
+      "pos": 256,
+      "removed": "",
+      "added": "也",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747229246,
+      "pos": 257,
+      "removed": "",
+      "added": "讓",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747230207,
+      "pos": 258,
+      "removed": "",
+      "added": "我",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747230669,
+      "pos": 259,
+      "removed": "",
+      "added": "意",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747232340,
+      "pos": 260,
+      "removed": "",
+      "added": "外",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747233032,
+      "pos": 261,
+      "removed": "",
+      "added": "。",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747235597,
+      "pos": 262,
+      "removed": "",
+      "added": "遠",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747236711,
+      "pos": 263,
+      "removed": "",
+      "added": "處聽",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747238386,
+      "pos": 265,
+      "removed": "",
+      "added": "起",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747240626,
+      "pos": 266,
+      "removed": "",
+      "added": "來是",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747241867,
+      "pos": 268,
+      "removed": "",
+      "added": "一",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747243553,
+      "pos": 269,
+      "removed": "",
+      "added": "整",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747245368,
+      "pos": 270,
+      "removed": "",
+      "added": "片",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747247004,
+      "pos": 271,
+      "removed": "",
+      "added": "刷",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747248953,
+      "pos": 272,
+      "removed": "",
+      "added": "刷",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747249979,
+      "pos": 273,
+      "removed": "",
+      "added": "聲，",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747250694,
+      "pos": 275,
+      "removed": "",
+      "added": "近",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747259723,
+      "pos": 276,
+      "removed": "",
+      "added": "一",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747260399,
+      "pos": 277,
+      "removed": "",
+      "added": "點才",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747262204,
+      "pos": 279,
+      "removed": "",
+      "added": "知",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747264174,
+      "pos": 280,
+      "removed": "",
+      "added": "道",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747265345,
+      "pos": 281,
+      "removed": "",
+      "added": "每",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747267289,
+      "pos": 282,
+      "removed": "",
+      "added": "一",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747269162,
+      "pos": 283,
+      "removed": "",
+      "added": "次",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747270192,
+      "pos": 284,
+      "removed": "",
+      "added": "轉",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747272359,
+      "pos": 285,
+      "removed": "",
+      "added": "向",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747274915,
+      "pos": 286,
+      "removed": "",
+      "added": "之",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747276304,
+      "pos": 287,
+      "removed": "",
+      "added": "前",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747276922,
+      "pos": 288,
+      "removed": "",
+      "added": "都",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747279397,
+      "pos": 289,
+      "removed": "",
+      "added": "有",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747282005,
+      "pos": 290,
+      "removed": "",
+      "added": "很",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747282758,
+      "pos": 291,
+      "removed": "",
+      "added": "短",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747283548,
+      "pos": 292,
+      "removed": "",
+      "added": "的",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747284451,
+      "pos": 293,
+      "removed": "",
+      "added": "停",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747285807,
+      "pos": 294,
+      "removed": "",
+      "added": "頓",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747287364,
+      "pos": 295,
+      "removed": "",
+      "added": "。",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747289806,
+      "pos": 296,
+      "removed": "",
+      "added": "跑",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747290257,
+      "pos": 297,
+      "removed": "",
+      "added": "步",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747292745,
+      "pos": 298,
+      "removed": "",
+      "added": "的",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747293426,
+      "pos": 299,
+      "removed": "",
+      "added": "人",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747294264,
+      "pos": 300,
+      "removed": "",
+      "added": "經",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747296327,
+      "pos": 301,
+      "removed": "",
+      "added": "過",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747297819,
+      "pos": 302,
+      "removed": "",
+      "added": "時",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747300264,
+      "pos": 303,
+      "removed": "",
+      "added": "推",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747301138,
+      "pos": 304,
+      "removed": "",
+      "added": "車",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747303765,
+      "pos": 305,
+      "removed": "",
+      "added": "會停",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747304477,
+      "pos": 307,
+      "removed": "",
+      "added": "，",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747306414,
+      "pos": 308,
+      "removed": "",
+      "added": "球",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747308348,
+      "pos": 309,
+      "removed": "",
+      "added": "從",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747310011,
+      "pos": 310,
+      "removed": "",
+      "added": "看",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747312511,
+      "pos": 311,
+      "removed": "",
+      "added": "台滾",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747315116,
+      "pos": 313,
+      "removed": "",
+      "added": "下",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747317462,
+      "pos": 314,
+      "removed": "",
+      "added": "來",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747318873,
+      "pos": 315,
+      "removed": "",
+      "added": "時也",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747320505,
+      "pos": 317,
+      "removed": "",
+      "added": "會",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747321018,
+      "pos": 318,
+      "removed": "",
+      "added": "停",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747322960,
+      "pos": 319,
+      "removed": "",
+      "added": "。",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747323863,
+      "pos": 320,
+      "removed": "",
+      "added": "有",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747324995,
+      "pos": 321,
+      "removed": "",
+      "added": "個孩",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747326304,
+      "pos": 323,
+      "removed": "",
+      "added": "子",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747328730,
+      "pos": 324,
+      "removed": "",
+      "added": "想",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747329381,
+      "pos": 325,
+      "removed": "",
+      "added": "跨",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747331125,
+      "pos": 326,
+      "removed": "",
+      "added": "過",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747332598,
+      "pos": 327,
+      "removed": "",
+      "added": "水",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747333580,
+      "pos": 328,
+      "removed": "",
+      "added": "堆",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747335899,
+      "pos": 329,
+      "removed": "",
+      "added": "，管",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747336927,
+      "pos": 331,
+      "removed": "",
+      "added": "理",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747337580,
+      "pos": 332,
+      "removed": "",
+      "added": "員",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747338294,
+      "pos": 333,
+      "removed": "",
+      "added": "沒",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747340537,
+      "pos": 334,
+      "removed": "",
+      "added": "有叫",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747341105,
+      "pos": 336,
+      "removed": "",
+      "added": "住",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747341882,
+      "pos": 337,
+      "removed": "",
+      "added": "他",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747343296,
+      "pos": 338,
+      "removed": "",
+      "added": "，",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747345391,
+      "pos": 339,
+      "removed": "",
+      "added": "只",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747346147,
+      "pos": 340,
+      "removed": "",
+      "added": "用推",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747347240,
+      "pos": 342,
+      "removed": "",
+      "added": "車",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747349690,
+      "pos": 343,
+      "removed": "",
+      "added": "把",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747351181,
+      "pos": 344,
+      "removed": "",
+      "added": "水",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747353293,
+      "pos": 345,
+      "removed": "",
+      "added": "慢",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747355630,
+      "pos": 346,
+      "removed": "",
+      "added": "慢",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747356460,
+      "pos": 347,
+      "removed": "",
+      "added": "推",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747356995,
+      "pos": 348,
+      "removed": "",
+      "added": "向",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747359247,
+      "pos": 349,
+      "removed": "",
+      "added": "另一",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747360804,
+      "pos": 351,
+      "removed": "",
+      "added": "側",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747363166,
+      "pos": 352,
+      "removed": "",
+      "added": "。",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747364705,
+      "pos": 353,
+      "removed": "",
+      "added": "孩子",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747365329,
+      "pos": 355,
+      "removed": "",
+      "added": "踩",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747367506,
+      "pos": 356,
+      "removed": "",
+      "added": "在",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747368096,
+      "pos": 357,
+      "removed": "",
+      "added": "剛露",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747369279,
+      "pos": 359,
+      "removed": "",
+      "added": "出",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747371307,
+      "pos": 360,
+      "removed": "",
+      "added": "來的",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747373400,
+      "pos": 362,
+      "removed": "",
+      "added": "地",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747376042,
+      "pos": 363,
+      "removed": "",
+      "added": "面",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747376789,
+      "pos": 364,
+      "removed": "",
+      "added": "上",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747378397,
+      "pos": 365,
+      "removed": "",
+      "added": "，",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747379390,
+      "pos": 366,
+      "removed": "",
+      "added": "回",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747380084,
+      "pos": 367,
+      "removed": "",
+      "added": "頭",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747382091,
+      "pos": 368,
+      "removed": "",
+      "added": "看",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747384263,
+      "pos": 369,
+      "removed": "",
+      "added": "了",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747384964,
+      "pos": 370,
+      "removed": "",
+      "added": "一眼",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747386518,
+      "pos": 372,
+      "removed": "",
+      "added": "就",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747388537,
+      "pos": 373,
+      "removed": "",
+      "added": "繼",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747390481,
+      "pos": 374,
+      "removed": "",
+      "added": "續往",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747391898,
+      "pos": 376,
+      "removed": "",
+      "added": "前",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747393976,
+      "pos": 377,
+      "removed": "",
+      "added": "跑。",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747394623,
+      "pos": 379,
+      "removed": "",
+      "added": "\n",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747396235,
+      "pos": 380,
+      "removed": "",
+      "added": "\n",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747397808,
+      "pos": 381,
+      "removed": "",
+      "added": "回",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747400170,
+      "pos": 382,
+      "removed": "",
+      "added": "家路",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747413145,
+      "pos": 384,
+      "removed": "",
+      "added": "上",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747414856,
+      "pos": 385,
+      "removed": "",
+      "added": "我",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747416884,
+      "pos": 386,
+      "removed": "",
+      "added": "想起",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747417593,
+      "pos": 388,
+      "removed": "",
+      "added": "自己",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747418819,
+      "pos": 390,
+      "removed": "",
+      "added": "每",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747419302,
+      "pos": 391,
+      "removed": "",
+      "added": "星",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747420638,
+      "pos": 392,
+      "removed": "",
+      "added": "期都",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747422407,
+      "pos": 394,
+      "removed": "",
+      "added": "在",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747423733,
+      "pos": 395,
+      "removed": "",
+      "added": "這",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747444948,
+      "pos": 396,
+      "removed": "",
+      "added": "裡",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747446375,
+      "pos": 397,
+      "removed": "",
+      "added": "跑兩",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747448495,
+      "pos": 399,
+      "removed": "",
+      "added": "圈",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747449376,
+      "pos": 400,
+      "removed": "",
+      "added": "，",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747450590,
+      "pos": 401,
+      "removed": "",
+      "added": "卻",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747452237,
+      "pos": 402,
+      "removed": "",
+      "added": "說",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747453337,
+      "pos": 403,
+      "removed": "",
+      "added": "不出",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747454334,
+      "pos": 405,
+      "removed": "",
+      "added": "排",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747455344,
+      "pos": 406,
+      "removed": "",
+      "added": "水",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747456547,
+      "pos": 407,
+      "removed": "",
+      "added": "孔",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747458995,
+      "pos": 408,
+      "removed": "",
+      "added": "在",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747461332,
+      "pos": 409,
+      "removed": "",
+      "added": "哪裡",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747462322,
+      "pos": 411,
+      "removed": "",
+      "added": "。",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747463193,
+      "pos": 412,
+      "removed": "",
+      "added": "有",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747465677,
+      "pos": 413,
+      "removed": "",
+      "added": "人",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747466946,
+      "pos": 414,
+      "removed": "",
+      "added": "讓",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747467740,
+      "pos": 415,
+      "removed": "",
+      "added": "場",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747469927,
+      "pos": 416,
+      "removed": "",
+      "added": "地恢",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747471119,
+      "pos": 418,
+      "removed": "",
+      "added": "復",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747473184,
+      "pos": 419,
+      "removed": "",
+      "added": "成",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747475582,
+      "pos": 420,
+      "removed": "",
+      "added": "我",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747477717,
+      "pos": 421,
+      "removed": "",
+      "added": "熟",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747478777,
+      "pos": 422,
+      "removed": "",
+      "added": "悉",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747479598,
+      "pos": 423,
+      "removed": "",
+      "added": "的",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747480216,
+      "pos": 424,
+      "removed": "",
+      "added": "樣子",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747480667,
+      "pos": 426,
+      "removed": "",
+      "added": "，",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747501168,
+      "pos": 427,
+      "removed": "",
+      "added": "我",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747513605,
+      "pos": 428,
+      "removed": "",
+      "added": "就",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747515213,
+      "pos": 429,
+      "removed": "",
+      "added": "把",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747517078,
+      "pos": 430,
+      "removed": "",
+      "added": "那",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747517612,
+      "pos": 431,
+      "removed": "",
+      "added": "個",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747518867,
+      "pos": 432,
+      "removed": "",
+      "added": "熟",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747520687,
+      "pos": 433,
+      "removed": "",
+      "added": "悉當",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747522092,
+      "pos": 435,
+      "removed": "",
+      "added": "成",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747524406,
+      "pos": 436,
+      "removed": "",
+      "added": "地",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747526489,
+      "pos": 437,
+      "removed": "",
+      "added": "面",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747528577,
+      "pos": 438,
+      "removed": "",
+      "added": "的本",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747530842,
+      "pos": 440,
+      "removed": "",
+      "added": "來",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747533272,
+      "pos": 441,
+      "removed": "",
+      "added": "面貌",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747535711,
+      "pos": 443,
+      "removed": "",
+      "added": "。上",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747536643,
+      "pos": 445,
+      "removed": "",
+      "added": "課",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747537664,
+      "pos": 446,
+      "removed": "",
+      "added": "時老",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747538538,
+      "pos": 448,
+      "removed": "",
+      "added": "師要",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747539229,
+      "pos": 450,
+      "removed": "",
+      "added": "我",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747540533,
+      "pos": 451,
+      "removed": "",
+      "added": "們",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747541774,
+      "pos": 452,
+      "removed": "",
+      "added": "想一",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747543980,
+      "pos": 454,
+      "removed": "",
+      "added": "件",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747562691,
+      "pos": 455,
+      "removed": "",
+      "added": "平",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747565182,
+      "pos": 456,
+      "removed": "",
+      "added": "常",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747565894,
+      "pos": 457,
+      "removed": "",
+      "added": "不",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747573585,
+      "pos": 458,
+      "removed": "",
+      "added": "會",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747575966,
+      "pos": 459,
+      "removed": "",
+      "added": "被",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747578192,
+      "pos": 460,
+      "removed": "",
+      "added": "寫",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747579867,
+      "pos": 461,
+      "removed": "",
+      "added": "進",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747581779,
+      "pos": 462,
+      "removed": "",
+      "added": "校",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747582268,
+      "pos": 463,
+      "removed": "",
+      "added": "園",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747584162,
+      "pos": 464,
+      "removed": "",
+      "added": "導",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747585121,
+      "pos": 465,
+      "removed": "",
+      "added": "覽",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747587645,
+      "pos": 466,
+      "removed": "",
+      "added": "的工",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747589858,
+      "pos": 468,
+      "removed": "",
+      "added": "作",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747591660,
+      "pos": 469,
+      "removed": "",
+      "added": "，我",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747594151,
+      "pos": 471,
+      "removed": "",
+      "added": "現",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747594847,
+      "pos": 472,
+      "removed": "",
+      "added": "在",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747595752,
+      "pos": 473,
+      "removed": "",
+      "added": "會",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747598222,
+      "pos": 474,
+      "removed": "",
+      "added": "帶同",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747599565,
+      "pos": 476,
+      "removed": "",
+      "added": "學在",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747600105,
+      "pos": 478,
+      "removed": "",
+      "added": "雨",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747612988,
+      "pos": 479,
+      "removed": "",
+      "added": "後",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747615213,
+      "pos": 480,
+      "removed": "",
+      "added": "多",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747616115,
+      "pos": 481,
+      "removed": "",
+      "added": "等",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747616578,
+      "pos": 482,
+      "removed": "",
+      "added": "一",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747617750,
+      "pos": 483,
+      "removed": "",
+      "added": "下。",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747619683,
+      "pos": 485,
+      "removed": "",
+      "added": "看",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747621133,
+      "pos": 486,
+      "removed": "",
+      "added": "到",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747622432,
+      "pos": 487,
+      "removed": "",
+      "added": "推",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747622904,
+      "pos": 488,
+      "removed": "",
+      "added": "車",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747625313,
+      "pos": 489,
+      "removed": "",
+      "added": "的",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747626615,
+      "pos": 490,
+      "removed": "",
+      "added": "人停",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747628838,
+      "pos": 492,
+      "removed": "",
+      "added": "下來",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747629490,
+      "pos": 494,
+      "removed": "",
+      "added": "的",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747630319,
+      "pos": 495,
+      "removed": "",
+      "added": "時",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747641168,
+      "pos": 496,
+      "removed": "",
+      "added": "候",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747642414,
+      "pos": 497,
+      "removed": "",
+      "added": "，",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747644141,
+      "pos": 498,
+      "removed": "",
+      "added": "也",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747645105,
+      "pos": 499,
+      "removed": "",
+      "added": "可以",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747647118,
+      "pos": 501,
+      "removed": "",
+      "added": "看",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747648720,
+      "pos": 502,
+      "removed": "",
+      "added": "看",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747649859,
+      "pos": 503,
+      "removed": "",
+      "added": "是",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747651403,
+      "pos": 504,
+      "removed": "",
+      "added": "誰正",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747653756,
+      "pos": 506,
+      "removed": "",
+      "added": "準",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747655130,
+      "pos": 507,
+      "removed": "",
+      "added": "備經",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747656337,
+      "pos": 509,
+      "removed": "",
+      "added": "過",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747657285,
+      "pos": 510,
+      "removed": "",
+      "added": "。",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747658538,
+      "pos": 511,
+      "removed": "",
+      "added": "\n",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747658996,
+      "pos": 512,
+      "removed": "",
+      "added": "\n我",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747661015,
+      "pos": 514,
+      "removed": "",
+      "added": "坐",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747662895,
+      "pos": 515,
+      "removed": "",
+      "added": "回看",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747664648,
+      "pos": 517,
+      "removed": "",
+      "added": "台",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747666126,
+      "pos": 518,
+      "removed": "",
+      "added": "，",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747666869,
+      "pos": 519,
+      "removed": "",
+      "added": "鞋底",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747667529,
+      "pos": 521,
+      "removed": "",
+      "added": "沾",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747669158,
+      "pos": 522,
+      "removed": "",
+      "added": "著",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747669688,
+      "pos": 523,
+      "removed": "",
+      "added": "幾",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747671435,
+      "pos": 524,
+      "removed": "",
+      "added": "顆",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747671955,
+      "pos": 525,
+      "removed": "",
+      "added": "紅",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747673748,
+      "pos": 526,
+      "removed": "",
+      "added": "色",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747674658,
+      "pos": 527,
+      "removed": "",
+      "added": "的",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747676241,
+      "pos": 528,
+      "removed": "",
+      "added": "碎",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747676757,
+      "pos": 529,
+      "removed": "",
+      "added": "屑。",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747677354,
+      "pos": 531,
+      "removed": "",
+      "added": "乾",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747679556,
+      "pos": 532,
+      "removed": "",
+      "added": "掉",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747680919,
+      "pos": 533,
+      "removed": "",
+      "added": "的",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747681415,
+      "pos": 534,
+      "removed": "",
+      "added": "地",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747683144,
+      "pos": 535,
+      "removed": "",
+      "added": "方",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747684478,
+      "pos": 536,
+      "removed": "",
+      "added": "逐",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747686597,
+      "pos": 537,
+      "removed": "",
+      "added": "漸",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747687873,
+      "pos": 538,
+      "removed": "",
+      "added": "連",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747690238,
+      "pos": 539,
+      "removed": "",
+      "added": "在",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747691384,
+      "pos": 540,
+      "removed": "",
+      "added": "一",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747693675,
+      "pos": 541,
+      "removed": "",
+      "added": "起，",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747694315,
+      "pos": 543,
+      "removed": "",
+      "added": "剛",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747695948,
+      "pos": 544,
+      "removed": "",
+      "added": "才",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747698562,
+      "pos": 545,
+      "removed": "",
+      "added": "的",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747700369,
+      "pos": 546,
+      "removed": "",
+      "added": "三",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747702165,
+      "pos": 547,
+      "removed": "",
+      "added": "個箭",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747704058,
+      "pos": 549,
+      "removed": "",
+      "added": "頭",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747705596,
+      "pos": 550,
+      "removed": "",
+      "added": "已經",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747706455,
+      "pos": 552,
+      "removed": "",
+      "added": "無",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747707671,
+      "pos": 553,
+      "removed": "",
+      "added": "法從",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747708304,
+      "pos": 555,
+      "removed": "",
+      "added": "地",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747710710,
+      "pos": 556,
+      "removed": "",
+      "added": "面",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747711653,
+      "pos": 557,
+      "removed": "",
+      "added": "上",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747713505,
+      "pos": 558,
+      "removed": "",
+      "added": "辨",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747714446,
+      "pos": 559,
+      "removed": "",
+      "added": "認",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747714960,
+      "pos": 560,
+      "removed": "",
+      "added": "。",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747717011,
+      "pos": 561,
+      "removed": "",
+      "added": "幸",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747717611,
+      "pos": 562,
+      "removed": "",
+      "added": "好",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747719700,
+      "pos": 563,
+      "removed": "",
+      "added": "筆記",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747720906,
+      "pos": 565,
+      "removed": "",
+      "added": "還",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747723265,
+      "pos": 566,
+      "removed": "",
+      "added": "在",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747725037,
+      "pos": 567,
+      "removed": "",
+      "added": "，",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747727330,
+      "pos": 568,
+      "removed": "",
+      "added": "我",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747729148,
+      "pos": 569,
+      "removed": "",
+      "added": "可",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747729735,
+      "pos": 570,
+      "removed": "",
+      "added": "以",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747732223,
+      "pos": 571,
+      "removed": "",
+      "added": "記",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747733264,
+      "pos": 572,
+      "removed": "",
+      "added": "得",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747735566,
+      "pos": 573,
+      "removed": "",
+      "added": "一",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747736813,
+      "pos": 574,
+      "removed": "",
+      "added": "條看",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747739321,
+      "pos": 576,
+      "removed": "",
+      "added": "起來",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747739918,
+      "pos": 578,
+      "removed": "",
+      "added": "平坦",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747742056,
+      "pos": 580,
+      "removed": "",
+      "added": "的跑",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747744291,
+      "pos": 582,
+      "removed": "",
+      "added": "道",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747745011,
+      "pos": 583,
+      "removed": "",
+      "added": "曾",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747746588,
+      "pos": 584,
+      "removed": "",
+      "added": "經在",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747747082,
+      "pos": 586,
+      "removed": "",
+      "added": "哪",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747748937,
+      "pos": 587,
+      "removed": "",
+      "added": "裡有",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747749861,
+      "pos": 589,
+      "removed": "",
+      "added": "一",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747752378,
+      "pos": 590,
+      "removed": "",
+      "added": "點",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747754916,
+      "pos": 591,
+      "removed": "",
+      "added": "阻",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747755847,
+      "pos": 592,
+      "removed": "",
+      "added": "力",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747758095,
+      "pos": 593,
+      "removed": "",
+      "added": "。",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747759400,
+      "pos": 594,
+      "removed": "",
+      "added": "下",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747760998,
+      "pos": 595,
+      "removed": "",
+      "added": "次",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747761613,
+      "pos": 596,
+      "removed": "",
+      "added": "遇到",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747762161,
+      "pos": 598,
+      "removed": "",
+      "added": "只",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747764542,
+      "pos": 599,
+      "removed": "",
+      "added": "寫",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747765456,
+      "pos": 600,
+      "removed": "",
+      "added": "著",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747767651,
+      "pos": 601,
+      "removed": "",
+      "added": "場",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747769883,
+      "pos": 602,
+      "removed": "",
+      "added": "地",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747771228,
+      "pos": 603,
+      "removed": "",
+      "added": "開",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747771754,
+      "pos": 604,
+      "removed": "",
+      "added": "放",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747772225,
+      "pos": 605,
+      "removed": "",
+      "added": "的告",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747773829,
+      "pos": 607,
+      "removed": "",
+      "added": "示",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747775154,
+      "pos": 608,
+      "removed": "",
+      "added": "，我",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747776364,
+      "pos": 610,
+      "removed": "",
+      "added": "大",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747777127,
+      "pos": 611,
+      "removed": "",
+      "added": "概",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747778503,
+      "pos": 612,
+      "removed": "",
+      "added": "會",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747780208,
+      "pos": 613,
+      "removed": "",
+      "added": "先",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747782270,
+      "pos": 614,
+      "removed": "",
+      "added": "想",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747784069,
+      "pos": 615,
+      "removed": "",
+      "added": "到",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747786713,
+      "pos": 616,
+      "removed": "",
+      "added": "那",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747788606,
+      "pos": 617,
+      "removed": "",
+      "added": "個",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747789456,
+      "pos": 618,
+      "removed": "",
+      "added": "停",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747791091,
+      "pos": 619,
+      "removed": "",
+      "added": "頓，",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747791971,
+      "pos": 621,
+      "removed": "",
+      "added": "再",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747794348,
+      "pos": 622,
+      "removed": "",
+      "added": "想",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747796458,
+      "pos": 623,
+      "removed": "",
+      "added": "到",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747797929,
+      "pos": 624,
+      "removed": "",
+      "added": "我",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747799565,
+      "pos": 625,
+      "removed": "",
+      "added": "自己",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747800930,
+      "pos": 627,
+      "removed": "",
+      "added": "的",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747801620,
+      "pos": 628,
+      "removed": "",
+      "added": "第",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747802111,
+      "pos": 629,
+      "removed": "",
+      "added": "一",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747826596,
+      "pos": 630,
+      "removed": "",
+      "added": "步。",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747827280,
+      "pos": 632,
+      "removed": "",
+      "added": "我也",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747828509,
+      "pos": 634,
+      "removed": "",
+      "added": "想",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747829759,
+      "pos": 635,
+      "removed": "",
+      "added": "知",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747831922,
+      "pos": 636,
+      "removed": "",
+      "added": "道",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747834266,
+      "pos": 637,
+      "removed": "",
+      "added": "下",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747835891,
+      "pos": 638,
+      "removed": "",
+      "added": "一",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747836761,
+      "pos": 639,
+      "removed": "",
+      "added": "場",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747837376,
+      "pos": 640,
+      "removed": "",
+      "added": "雨",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747838812,
+      "pos": 641,
+      "removed": "",
+      "added": "落",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747840705,
+      "pos": 642,
+      "removed": "",
+      "added": "下",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747841395,
+      "pos": 643,
+      "removed": "",
+      "added": "之",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747842166,
+      "pos": 644,
+      "removed": "",
+      "added": "前",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747843918,
+      "pos": 645,
+      "removed": "",
+      "added": "，那",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747844647,
+      "pos": 647,
+      "removed": "",
+      "added": "塊翹",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747845997,
+      "pos": 649,
+      "removed": "",
+      "added": "起",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747846604,
+      "pos": 650,
+      "removed": "",
+      "added": "的",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747849184,
+      "pos": 651,
+      "removed": "",
+      "added": "膠",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747850341,
+      "pos": 652,
+      "removed": "",
+      "added": "皮",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747852271,
+      "pos": 653,
+      "removed": "",
+      "added": "有",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747854370,
+      "pos": 654,
+      "removed": "",
+      "added": "沒",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747855146,
+      "pos": 655,
+      "removed": "",
+      "added": "有",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747857507,
+      "pos": 656,
+      "removed": "",
+      "added": "機",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747858017,
+      "pos": 657,
+      "removed": "",
+      "added": "會",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747860584,
+      "pos": 658,
+      "removed": "",
+      "added": "被",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747862108,
+      "pos": 659,
+      "removed": "",
+      "added": "好",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747862561,
+      "pos": 660,
+      "removed": "",
+      "added": "好補",
+      "source": "type"
+    },
+    {
+      "type": "edit",
+      "at": 1788747863859,
+      "pos": 662,
+      "removed": "",
+      "added": "上。",
+      "source": "type"
+    },
+    {
+      "type": "blur",
+      "at": 1788747864459
+    },
+    {
+      "type": "end",
+      "at": 1788747865059
+    }
+  ],
+  "declarations": [],
+  "task": {
+    "format": "xiezhi-task/1",
+    "id": "general-education-fieldnotes",
+    "title": "通識課｜重看一處日常空間",
+    "due": "2026-09-14",
+    "rules": {
+      "找資料": "可以",
+      "修文法": "需聲明",
+      "翻譯": "需聲明",
+      "產生草稿": "不可以",
+      "其他": "需聲明"
+    },
+    "note": "請從一次親身觀察出發，寫下細節、原先的看法，以及回訪後改變的想法。可用中文或英文。"
+  },
+  "scenario": "先在心裡構思，坐下後從頭依序鍵入，途中停筆思考。",
+  "integrity": {
+    "blocks": [
+      "98a4cbf63fccba9234f2dfcfea0d33a6e5e1d3502153a91bdd0dfdb5afd2f131",
+      "795819c0c0059de56925f2adf0cedbeae18c43aad332dbd52733b686aac19d5d",
+      "093c087e146ac42a1a1d957764589ff7c0a8cd359d4fd7b1493c26e3c2a4732d",
+      "2e9d921b6a4e2729ee36196e47646d48a4304aad0275601de5bb039a771743e7",
+      "d3a00c8e57df37856bb3f763287405e78c5a10c6bf9c02f87fa132bac740e42d",
+      "cfc193b60a7613dc5b28a0222de6520550ca921e437cd6e9dcc791dccfd9df62",
+      "52be9d79689c3334e447dde71e101d23e8158c6d6984bdf35b4717ad93071e4d",
+      "a1f5a7a1a16ba83b3c1905fa3504a07a4f93ddf2a13b42e13a5d27b0a0f322ff",
+      "c974f9432e7f231dfdf2a354553c0f86d3bc374365fc4a489ac304e7ab753387",
+      "d06303f542f2c7cecd283a645f222f10537d06c279b48bdc96337c6441cb8899",
+      "bb1b8b70573541490a6cb1eb2f44d4ec87f0768d7fb0f7e7366a41caea7857be",
+      "376d691ffdeee424b8f9b44619dee729dfa0b2e520b8f1f6fd0a64976c0568c1",
+      "f44819276f10097599c781c5fe020fde0d6add76828acd383b6c1526dec29bfe",
+      "8503be9a5717e5f931e2c84f249a53b4dde57e867c2a357e1eb745b227917026",
+      "7ff3fc21b3b3f9cf47a2501d1927320c2dde2f3167a66350c362a0f68829d1e5",
+      "f0091b291fd9cf73f3e7ea27485a6e8e3c58cf2be0e015b3fdfa0c79c1cbeed5",
+      "525ed2688d824da9de9fe3a288ea8d5d65d01c41872e921f236c857fe95bd9a1",
+      "ab5b06b8f23a8231b6bb5a6cfd1c349a96952660bc2b84c0cc277300ca801b1b",
+      "a7fa5bf9dd1011013ccc1ab5371b9327d3d640c7a30998fc470090496b4b4cba",
+      "6a02c3c14fd5cf3aee9c60046c9571d702232a60687aaf03b0933dae93c50dfd",
+      "f157a20025e975c55c5aadaa6f95fab9f1a36cf27765b6cebc3e0ae1cec4ca57",
+      "43155074074692f392009af13f475a07dea5bbbe268a22adff783906b4a010bb",
+      "7a44e116552f041b38444fe8823ee5d154bd4e8c614d122e8035afe8bd2f500d",
+      "3321f57aa78949f2b77cb2414e8934cc306df302cb11fc6b7c345de07a47e73f",
+      "40e71a7312689102fe96b59448fff2d823c0bddbb94ac54d4cfde19b1daa78b6",
+      "2155933239394fba435ad604866a377a5d5284a9cd5edd8a5dcbe25d0237dad3",
+      "18fda011efdc98d909d5ccd17f99ac80dda5c42112e88695dc66eb7ca972ae78",
+      "ddcdc7700127109722d4c9d7a814bd4b11f6032e608c19f4e6ee222678f0cd17",
+      "0cf093d5bf8ab1007db92ea21a6c687fad7c076f82ebb59272d71aac965cfafd",
+      "98a5d956acdb543021527f85d2be1e60062b2511e8e8af126758e77adf12a9b5",
+      "29eadf221d0c44929140f3017fd933302d4286a33bded8a9c8bd5bf7194779c8",
+      "4cfe1288b796f95201def10e274da4c2952be921708f2e538ea1776179556b78",
+      "f4d5e247439ca5656c8ab5387b06242560636e1a06d9f0a56028275bf419528e",
+      "a9151490205a339fa0738c1abd179d564214abb2f9a2d0d1f25df8b099130a09",
+      "fd71f8c225220dcff44d15e167639a11cac7e6641e461132e3a377260ab67350",
+      "c940e4fad4dd8259195c1f6a6d2c3fef989d1c5e866b6badd9323d7ee4185afb",
+      "50903611e8ede7bbb98e4854af304c807a8cd77fde5ceac5f445b4dd53c28eac",
+      "979df0d3e7b3c706b5d13067b4580b15ab174fe16b23363ce3c13b10fce69581",
+      "63bff68ec713af0ea13112af76a469cc47a2dedb52ef050d9b99e0b0d833f73c",
+      "7f9b990c55f65f522f6ba0a197463bf5410a233433528f5d77ecea3fb4407d83",
+      "2a9ed3b502a7e54de6931110ad7b63fad093e246fc0d437d8c2e0f838e345949",
+      "a9554c08bb2278c2a2ee0661b62dc683430ead1cc80f69338a933ea0ded18c9d",
+      "d8a101bd988a2496aa8b5d83cffdbbbea594b5acd08d175fe23a24b75541a4de",
+      "b2021c851696763a39922b5ba2927586d5b0d59f53e1d187124520c6d5c0a4fb",
+      "bbc4f5c973c59048380fa27d4cc9e607e8327b3196f517abac421a201a54baf4",
+      "e2a8f85f302377e20ae425197347708d41ff2312981bfe30f97415fc58e37305",
+      "dcaa8cdadf6b9ea445c84b47ac1104e98ac8123d874f8d754b6fdd5a0e6fa042",
+      "ee5dc65921979654d6deb94a8fec618ad206b868a354a625299621374573bd15",
+      "38ead55619e8f4e6ccb8db5a81c5a7fbfb0bb3ff9a743c7ec9be7db376682cb4",
+      "2798e8834f050b1a0fcae5021d4b6b9ef9e6ca474d40cad727063740c9b70774",
+      "475de105ffb637189ce01fee325cefbe6b5982a3068bafb36a9c3cac8b38e0c3",
+      "44f37156d44dfd79b53ae00bcb6f903d004c4b6e60e1cbd698bc3021d05e5332",
+      "fabff085db7b3356292d0febe15e57d20a0fe09ee83dad5f2cae9ebbb32b4a7f",
+      "165cac7dae5f87b64a6b7c63b8898126d86194721304048d9a523274b8802f14",
+      "9a2f98f89c9a087ba5ab0e4d3b3bbb625c361c2cf5f71fa2ab4f54a441564d26",
+      "6146136e659c7f136fceff4c5b5b3cc2d72d678ffdf4455fb1f9a513780cec9e",
+      "fc21598af918bdb93e2cca7ba25ccb923147848a64f998ca820d9f184a64094d",
+      "c4d9f044e8013c4731f45f221a8de2bb6fe4fde4418853449b090cc7617a034c",
+      "94064b91dd4a8aa3ba1a76b835984c980fd629c2dae0c6a68f82430a8f04c453",
+      "1d54003c02daf0faa385ce0458d18c75745e1033cf11651ccb97ffa1b8380f3c",
+      "eec78e12cbe89ca2a94f7863f0e3412b3ec628225cf3c76c547d6287263d8380",
+      "83459334dda732a75ba6d3a9e8c559c1524bf02ad881094a326d05373b06198a",
+      "9aba89cc646dbf42b4748d8ec1001b397e8f3aa32acfadd1751a1be065f2f289",
+      "e55b7d38ebef126062f70cf919c3eb25624c27d47ac4fa7735a250bc52274029",
+      "d32d702be1a36a65c6b0077534e4a71c854a8e7732a886817fcc45656671af8d",
+      "8a37a8c3b0f8790ea526dd0adba9b6fba4371896d6560a03ef6f960a0d4b49b1",
+      "2086c18be1b517e5f7f4272dbe9cb37dabb0d27c13396afb5cedda8e3479056c",
+      "3e4ad9c1b3579ea5a884335f2f00ee53e277e0da930150ccf0f3c22f79f2b79a",
+      "0bb3bb7e9682355b186e7a39b345b29e4b70bf555a020911a6b5c1184b8a73d1",
+      "1f50ea4be2181f3cfe0542a59e061906254ac0238c01aebbe1b6148430c9ec4c",
+      "1e5ea3f35e75e580d4976e1af3e02de7a2b0ec63d79a33cd936106bfeb55024c",
+      "220b6391214c19f520005630a5bcd3b2c877641d24ccb9f555dc79a5db7b8f1f",
+      "408eadd12153845ae88eebe7044d0dacb90230225380d03779a0e3b4b39aa972",
+      "9aaac5a62b518b6e75e8a06d2a0ba15a2c19491d88a25d72e33f06dc705eb75c",
+      "a8efcee62e3f51b038912a393a8897e6ed770388a827577718570618fbbcb754",
+      "12e76231f4b41d1500ee065f8dc8c7d2fe8a566aaee61df7a2f84f21d8ddfd15",
+      "722db7f448e17308c19bcfc2fd317349131d8c482f57a5ca3e7569d7a25087a2",
+      "d5516a9e03f18c7c2857a90a58445e1a460b54bdae6a28335ef97a42f20bf706",
+      "0a3bdca4c280064be95fa56746f7271f67c124ffb6a3d0688e2f05e6be9768ec",
+      "c8aa7a636db5336c4b0bcba14b238f8820811326c2f25687b1ffc22814bfa1b9",
+      "2bf5fa6b5931d60d03ea5479999b204af56f9aac315bcea3251633a212580192",
+      "1b41f76ec9a85b887dffca0345c60ad687a0b8575f032860b0b971f69104307c",
+      "e42a2dcb6ca8828b7b96550bfdece2f16ce5d0aabe614b5a9c38c671676d91b9",
+      "5933f52676a372e85390a5686d0e9eb33f6bb4f96f3fa8ee520e6cd4e5bb58f4",
+      "ed77568f0ab2fd2f79f5f747725191033174ed1f4645146ef07c47144cf8b8fb",
+      "fbedc297e70549bbb83126ffa95ec772b0db41c1a5f2245f4b502dd2bed0ba7b",
+      "257fa931973a72c9e040a3bece4a5e3d01086496c031f9116f237194134a16e0",
+      "08286555ef9ae563d19098e6f42f76d4599ae774e9b904aac6af58f893390e02",
+      "f3bd9431afa14d4f4e899f9edb1544abf2aedac5459d178d6e30c34732d7e5cd",
+      "d96c9c3275e5329365aaeaf764c298b2e286b7f59d4b66ed43bc9d0cd081a46c",
+      "b51762f6cc69648ea8d5203920d7cc664a84dcb75e50dd15ed240758faec79e5",
+      "b4a71d622f7dd34392c81f11c1e9c3c6a4a74dd5cff40206e79fd1559553ec1a",
+      "a4e4fd81fc442ef71833dc5c7a7655fac98dcbf9fa56327c36f3b0c8843b23ea",
+      "87a235fc2ec84dd3c0945f87644192d9c40875fa9d0e2334147ccb6cb4342187",
+      "87fc5769417822a30abaf4143304bb303dfe57af25d8fdfa77e33174f4c90969",
+      "ad4b47bcd1e40c40d2616a819b793c1b396b6ad26a8d5133c86dc3b64cf23a75",
+      "f6d79910abfbf5285d00938156a1058ac6fc775c0629eb73eb3f167a89050ded",
+      "ab1f60633eb0acfd86858959417ebd523f7457bc96c2a7d75731ab39be5f0e75",
+      "b63903127e55e8482538237d0f46ca4edd1fa50d288ce0ebf013bd90e72c3026",
+      "41371f1d285c09863295232b1aaf7d0f13b8cab71b2994e6e524096441dfd6b0",
+      "d8b0cbcdae8679f8f2c0cdec34d652189cc00a73f70ee15afba5cd6d8eb8f43d",
+      "512701e14a34e12c517e5683921b68eff4fe96e5b2b5ce1797cfcd3ca4ba32b4",
+      "c5874d46ba9e23c80efc659d5071c72fca25c797cd74d9de907fec532e8b0ebe",
+      "e98fc35441f16462aeb53c8798adc07d9dc47211225577b628f72947707f7ff0",
+      "72a4ba69ae3e6741721ee8177b115aa075eb67d89b4d1b04e116c528593189af",
+      "9fdcf58e20f8a57d913e6c17cf36841913519f8cf85664c65facdcf9ed7ac609",
+      "13b1285bfa127fcd5c8ab6461cb1bfc3cd975bb51bfc2dfa2947a1e7b031ef74",
+      "dccbccfb43a731eed4ed270ad0be589c29b3c4335262e77d8a464fb8dd4a2d97",
+      "f92c3c95406c392082df8f753f3449d62c580001cd8d2c6cd315e2e9eac436ab",
+      "52a126c586a83a56e183487d4449313e08560bf1d411447e59c56e2f49dd3d80",
+      "c003d0786bfc5ebe85af9b5fa8accc894bf706091937e9a2858f5b57620b5911",
+      "23a553e7714acf5fc4dd5dcffc86a51a68fd81e5a90110987c0c58c361ad013a",
+      "05ada368c3d237185d7f5e9380a63f71bff5f0cdf81c2421f381495fff96eb60",
+      "7523c7ed6fa2144be7763842ec862ad9d6a88fe8e7cacc504bde6f8d25d142f3",
+      "a5a2a18428cc3bf03f2268631ad1869f59659643fef365f2b4886b08d8524015",
+      "e77dd22bdf6c0699bd7a8d153033f4da330b2c54b54d2a5550a9eadf36323820",
+      "ec82c08bba73522d585928ce4097ed0e7f97d8ed10bd607a340161e5a49a66da",
+      "46ed930d3b192cba2428f96614e231c34c67f422162c022b2bb7bb801a186e45",
+      "3625f98619cdfb633eab232b260eb91deeea4ba3659fd6cc8f6fe9d9575c54ce",
+      "afdc11dff833f2ed13a030ac845fdbfacdf3301ff959d17949e6f031c2034e0a",
+      "fb1c408df0a1d7d5b92abc0dae48b7e352f47dbf70f0832b70343c58a1085b63",
+      "c77237eefd2979a74f8a679776365d348dc148db38c882079f7034fb01ffc621",
+      "5f9353d558d4c2dc9dccd903ae1d03a8a185a19894c23060302765bc2136dd99",
+      "bc88f01b962e0759ce72d496d19afecb4a236d7b4ef6675550cc853ff21d40d6",
+      "ba867a62774c14227bceff138079521f0a7bc4c234b8b6e08522a798f9027d92",
+      "5db48f9f8100aca9676616370ac53d3fafc45b8241fef7a68f794d17e2fc7481",
+      "628bf9eb6d821dac26cfd79caecf02742eb07ae9f2dc6a364b94693428254f39",
+      "a09b4a9e5da6652a4f7ec53d3e6864f07657612768f8a3ee6991282c4fab6bbb",
+      "1fd83264f0ee5df168374039b63830a5c43df333ae2770f5bf4d1da26cf30ae6",
+      "eea3d5b452022f147a643b676b8a6cf903a630b519001c88044ac95d5b9f932c",
+      "42abc6a60e0aeed021ebd7dbbeee6e57b495d3ed0704faa5a14add91a5e82aeb",
+      "b8f8060ecf6364cf5dbb15997d392c9a8991d8aa24fa4be9021c7c07e1e73415",
+      "fc54696d495ba850e0d7be809c924c5b74738cd955fe34c47d6675b6860fbac8",
+      "d2cfa727e2e30ffa978b9465ede925d1033afa8de5bfb61ac999cccc7f43f22e",
+      "659f8d2e58cf53720f30cdbbbacbfabab64de5fbceb85c00b7f426779e55f723",
+      "d5795ee302e727567771c29031fc2fd2c5a9f47125fc6a75f820dad8dd8edf5a",
+      "76a638499b2e3cbac7332895cfce9c834a263e6efe30f513cb9ce45a13079e39",
+      "18ce12462f63135ad753c395405ee20e51fab01a56146abb1427b139ef40a505",
+      "d25fa0cd640b2fdcffe3f7c568ad3ccc2020d567c31b2984b9497777ac4bc43c",
+      "613fbf11f22c37cb5bc712acb7cd70ce6cad1e1d94bc0166a948e6df643edc84",
+      "fa813cc4912e8627584fc1a0e2cfab1dc22d7011146de05cbbe3ebdc7c43046b",
+      "209a5d9eb6ef0528fdd84bd745c43d0652961d27f098a8cd712d857512d62595",
+      "79a73b3d29dc7907bd5cc48bc526c9b247b245224afbdb1853c0310f32467ff3",
+      "8e5194a098855b5b4390c43ff26aa17f17737ca2ab9e57c5ec81123be7f16906",
+      "e5a8d8b43c31def790d758e782f698b94372ea8548b164fbdf6029f62b961ee4",
+      "c4870074027148b02ccc3af7fa9885c3afa2968fab10bce57910090f48e038ae",
+      "49d9b3eb4287ee7028b57193066e8cc683c7e6f4e0da877ca5f1abeab4a6d6ab",
+      "04570adf3233fee9fb4f5264f62fee15e9c0319089c002739ee69b29a2db3eaf",
+      "28369c9a3ae5fbc6e6a26f09ee72fccf9d50782def1309f0b28d8e21b4a7c991",
+      "34dada5ed9006f6a7fa0ebc6e1573b9a7e822543c4ab2f5d3bc904c7c8fafafa",
+      "af11e7e33b22f7046da596283a2ffbba4a207d89c56f2a1cceb4923125ae21b9",
+      "eb8da656361cef94cb6b92910c5d88cd6c79ef8fbdb5dcb3ae5714be95b95f80",
+      "f22be6c86c418b36a268a147f7276eae367e36a1c8a44af142ba5a6a228ad9b0",
+      "46e1e2002dd720882f2c086a91a58aafa81baf577810acaed56d9c238e9e5a38",
+      "848fc7eab890680b0fefc965da9005f6c1752a850333bdaaaa26750b53ec5d89",
+      "ca87fc4276bd1d93e9e58e792cd29ca48518bda35558f027d028ff4975421ef1",
+      "89259130b6c506eca99157e1f7b6611c4f563c3ad66055b0874cf4d614d2dd21",
+      "14129f689fda6be5d504729031ce576fe1d73177c11aea4d2c69d35198415789",
+      "f0c4842fd3ef8c8243637dc506970b4c4acb63bdeacafb0b06cc02c176f5a1d5",
+      "5829a585ae010f33ba405f15f3f513f519f7da7d9020b781e1fa594b4ea831e2",
+      "a50b42330592dfe05204cb0913fb692ad2a2a926433dd51d53f76a8d1b92e3bf",
+      "b38946c51c34f92a8ab62584038730f123fb235b5148130f70cb9d74c212212f",
+      "eb5f1e00a7837129f7580f5e44cba4c2adf72f4b683d89e92233301c4d0ddc8b",
+      "dbda475f1f7808f8028756be397d9eac04ab8dd1819caf26ee7c530f25fae137",
+      "ec9a326e44af2eb4bf256652404711185da68a04ba41ff59b1ec8ae430bd02b3",
+      "cb950720a7d6ecb0bfa9270b2c66736724c28454d22a10277fbd4810e733cc29",
+      "23da98119df35a621d9d8cbe67e4211f5f82eed9f793168fb79e5520880db647",
+      "225154f338d1acc961cce9fb18c7b3a4be270f7e61f0d034d227f9af046200b0",
+      "629d69b13e3bc6b02b7e04d41cbab1343b8ab66ea7cb9a0cfb8ca2e3c8d1c2c3",
+      "73550de6b9b77bf1199ebe7f295d1e05b9bae47fca7448f157fb80d76bfee079",
+      "85c702295d1849b1cd81f35778ad7ccf253709b21fded1b6d6992068e363e4d2",
+      "67ce0365fac66e3817b4c1294c797ab83557c4a6fbc9e510d0823b160f7318c9",
+      "5b0c28efdc1b5cde0e7bb50133f1f3b48823bcab6d76fd209ead2e2660cff085",
+      "f6463db81793e9fef8df62ebe1b2c1d93fce0650bac1346e4dea5f3eab9d53c4",
+      "70f1278ed62e4be6a02b1fb68e3c8a7af045cf142d079ad4e11eaf7468d7d530",
+      "3baa7d631b576ef32de502e429b13a7621fcb42d0aeebb2657b7f3e1a7f063de",
+      "bdb10f46337939ec2ef8cc159b1abdabec93bbb0592c619a7a4ea30b0e2049cd",
+      "57b2365e6e13b6c95a61bf1b2af39e23cab1d74ab71584605da42aad3bd1d120",
+      "ebce62f6d281e9b45bc09aaabb06f4ba7e46fbfd8e9b2d8ba7b77cff06e813d3",
+      "a414430d4307f48dc3a186faa2450898b2b1635cf5eef19a196689cd5767c0cc",
+      "5eb4632e753ed609edbb91ea88786ecd534ed4988aeb51aa52a9c168797f5482",
+      "1e2a5df650ebcbace1fc30cc126e72adb5c0292a5b2aaa5521a7775374352ce7",
+      "4660efedce2f8aa1d96ac9431e53c42675e29cc7de4fc07cf3e93723ba4d6139",
+      "017c454754d39c4cfeb018df2a90ad5ba3fd9ba19d811e05379b97699ac904e3",
+      "cc00df858d7ecc338dd2222e7ebf2bf624633f55dc62976b71da017f67065c7d",
+      "308c3d40879af2bf5859c44c3e3606f0ad69dcb8663261e8cca723658cb40d35",
+      "80bbe3dab467ed56a66064776d78f928dfc12501b4f80aa37860a9254eb1c4b1",
+      "467d4726a7743d1ed9fbe6e7ef5d67c17be7c6145ef594b89a8234c8f9d95f40",
+      "4f3ab093a1d248c857b18798a80edca0460cc0be7b6b4ac4084d48150105578a",
+      "d54a0b3b6745d792a314db8e888c05bad8fc65241ffc2ee4f1e959573fbedcd8",
+      "41e5b7641df787f03ac2b3a01c3a6b67e82dcb37b7b140226b2c94a05ef1122c",
+      "249c150b2945f71a13bd62aaebf43cfecc6ec4cd62acc9957432ed914a435f24",
+      "f341f39d1709a6b0155629f57a0225e8c84e212689ec0d05162898c4c32d861f",
+      "9260f8478743fbd700035c3a24be83a27247090b76a6708928403c4056075f4d",
+      "4f37ffebc75b7546e3472bd5e94b21ac69a60dac3919156967c105c2a1afbdaf",
+      "208bd1ddd946e6347138229bf582e44411b4f53965c4c9336aaa825b1860a211",
+      "e10d130d43e316adaa041ef452563395ee04bee05d2fb697b6413ceccf9b1505",
+      "7c64efe3abe6e9f530d56e39586479efa424d59e7ced48657bc543765dbac5ca",
+      "9f40b22c83d771df7497f14fff6abd69f4f9cd20f531e1709cc3893337e02937",
+      "1e8e388701e3f9956d1c69683724dffed982dd700f34e13c517f7627a37fba17",
+      "46029ff8732512f4a845e168c56a57a97e0a712d112d3d68e6a3218eea4778c6",
+      "615eb7571019073e8e1667e27149a3a92dc18a41748b519355bc27fc9e30990a",
+      "82067c168c229c03f2c1139ce4cf59312297bbce53eb268d7b10ef4e98b4161d",
+      "2da5aee7f7b4ae0cc656a38b226e73c19f2f9e21716c7c5666d64bfb73b4b65c",
+      "d72a8fd5da1a508d58c7bdddf891566e4da0d1ca0f84dbd030e0b338bfb02239",
+      "ead83b6c72de01ca32c43785b4d14a9484f37991d269a74727adc6e079ac1c29",
+      "12d43d7b738771f4039277fd03d807a6ce791a0077b8280c81fef20e2ee58c08",
+      "24d0a3d9ab35df70735f1bbcaa47016a2dd908f9890a56a1cfc3f1ee93dc4d43",
+      "4900dc6679b7533b96998e9f82b70746414b3039c31db8ca612609b61e9d40ce",
+      "9cc2a54baf6efbf6410309d68e48a05d74fa8828769a7e37ab2af7ea823ac903",
+      "ffd79d35d19509238cc3a4a00f62323741598746c23e9b9059ee09cc06577b02",
+      "390ecf2636934614485f493bb1523adf86d9c635a27c85e8c6ed2d2e98602a90",
+      "e3698e491dc8b4029883f9808981c1b4fc9653219217c7d91b87a6c9a875821e",
+      "b70066d37d2a5f41a322762bdb8b886b50e11863426a1fc0906b4ca73a27d3e2",
+      "e4db1415c3098379f09813ac2c10ad96532cbea88f1440cf74cc444017cca129",
+      "90d33302f17c3215912672801d9befc7dc273a6ef32ddf33c98c39e9a93b6255",
+      "7a465dbc5d384d6c2be1de5528c1776a60663209d53b2411f5ce6de012d2b372",
+      "9767010eee7600b28671f311abcd36f5f456af10258b8f801b29560f8939839c",
+      "d5ebd61cab5f21bdd0bc120bfd8b2d366b36619b2d762401a679c363a9a6630d",
+      "74f4d5eb45ff7808bdcd799a885defba71e41f96f51b1c7c76f58aeed848a914",
+      "d0c3b172f0af286dcd3d96b554c6ec65a291e9eb89bea5639e91158e97e8c979",
+      "022f8bd66f661f92e470dcb352068cd4850ab6f74a4479c620876a6ea8e59da6",
+      "8c79e6f33dec3628f189b29153cdfb43129e9e8106aaed62a6705c9264c82498",
+      "19cef85ede0e5d26c922c05778a001ce5d0d520ccfb0821bdb93886fe446ee87",
+      "b8de363d727e33157427b0c9ea3dd932f187624f0fdb68e2c5f225177b50497e",
+      "e7a67c942cd4974dfb68202660c548d0050232e8959b372b23bb58bbf10c2a20",
+      "230ae6a8659f8afbe29fe20b28970996c8d24f5a4b9ebda50d368e389c31869d",
+      "74266ae5a6ba16df0a1d78b267f42a31ae24ef7714f2f3eb3c1cf5ca1f83d111",
+      "31efe6eb322f590b0f9c5d7b401acae8a4e44f4c3e4126cc2b041572a8513362",
+      "1b4f26fc4e23105e674c321be1a7517ae42ad53c76b0c2baf441ae6ce859bbfa",
+      "9d832132d9d1773799330ec4c67d1babd4a3d79eca0c1cdae7e820af2bf62231",
+      "ccb201f8f88f480a2486273c68417eba6bc9ba7116f76afb82983d17a75dc109",
+      "267bff9ee86e54f4801a9c9d84177208c455c3843b8f481d90c8bfbd9161f36c",
+      "cef129597f202f0643bf744669f96221f39d6b3f101a7c058df40da899778b4f",
+      "5d406a2e85bbc565c4809c8d99000ba7cfa443778d8292a289ce1d3d60823bae",
+      "a6918fb989a77d87557a02a0a1439e80f0d5d4b43423586ec33cdf16a60b4e84",
+      "3e81ce977a3ee69fde71f6695bcbed34eb4e4f6fc73a80b2a9fce29decff7e56",
+      "27fce6a800e69eb28ebe6c748c1f0f55dad2fd2af05f82cd4beb2ee25b3e78c8",
+      "4c1283d01a9dee034f83d72fa2500f579e47374ec1ad6a2cd667cd4e5df74d80",
+      "2d68eb8480fa633d1d6f07cf6e0715a9759c05b5085f7c6233610989fe706640",
+      "4837fd45dd1100a352f9bbfaae75118fe132cb295b068db98a3ecf5253903bfa",
+      "7e762239e348965f1ac288110b43ec9162151284f9f0a83c6a4a174edea1e878",
+      "aa022aa980b76f828dbaa670c84f8c769bf667237568d6cf0c0e783d39fa2976",
+      "b03285d4e125a65ffb6bec055983d3e050b28c2a017d78b5a4b34c3527668f79",
+      "de97164e574c5e90eedf22d4c44f682ce7f0711a8103b890c9549cc0a3a562c1",
+      "44652d3f7a522305ee36b9b9e618dc16e2bdd2b41070a84c85e3c00956713eb5",
+      "30310dcde561861b6e35254b81d0b5426805b2cc0690e4e1c725c7109cc67fbd",
+      "a8880dd67694d27e0977ccb31c835f1c306c88514ec7c4a7cbbb9d7090457cdb",
+      "702ca9ef8557b453c0c86c2a5c80d94537229c178cadd7608f9d85076a75c366",
+      "c6aabb0dff1743b3dde21e8a7bea3bcd97acbdd3735428305af5c69ae8c2d160",
+      "1a498b091824080ab44e9a705b3416f2fae23aba41f9e1a69d92522af59462fe",
+      "e32b8f75c7b9464e0d9f8131ed1fb6df3e2d0b87d447dc5fd33c599c5ac44007",
+      "6832f057ef172b4ff4d922fe5ca5c7d3d98b2326e4fa4b8efa319b1719a690d6",
+      "f172a8224336df5227519e2978fab74e797b53472edbb54c977d82dbee4aa989",
+      "53bed1ab57e3dcbcd9e22d5f1e9afc6ed9f6d9b5e976b5b2b2fd84f8e00cc257",
+      "769bbc26f6b826fd41ce9891ae8865b61d03d4b8fd54977422e2ff284aead4fd",
+      "538d7633f8828281e267f4e95d5d7464f8c2cc4557b5ba711edb7f1e67bf9053",
+      "0152e19c6cf86b598e03aa1e6c9fe229bde554d26b1e1d83e75e279cae10f1af",
+      "fd3f8d9cfb594f3c30d13b82fe04739028a3f03afe090c2a5dd41212f48fba77",
+      "c6f9cba5df59a0059f1f0e9bf670c92f5193674a88af8200c26ad56fe75093d5",
+      "a46d974a1f8877f347198c2ee93fa759c62e89b1d8702e969e6246af786b7ba3",
+      "a951ae9d84c8e35dd2ba5368b06e418da69c9753e08f5964a9466021b784bd92",
+      "e641181601e08afe38dabe4665f36e7a1bf449fb3c327d14555b9cd0807a6d7f",
+      "9695ffab651ae1f6bee126780e1beba029703b73e8cf244b903ac49b341aed1d",
+      "34d1e0d3b6a9cd5e8d2d87054d7f6c0331d0939f8b01db270079d5a5cca1ac0b",
+      "751b923db78baea2cff1cad65d4ca0394416f4ca9a8a40df13839a51dc650815",
+      "eb797606ef69ad5366edff40841ed2b6b96675d2f485f8d50edc8e5bb0e9baf8",
+      "e1d803d2fe7404ec70c31dc11ed6b1a3c7d4c692cc193ddecbfbf4200256e0b3",
+      "211ed14f0340fdcacc88269e67fe7e5bdee5604a2cf89446a59fcc285096e4ca",
+      "590cd9b85526c57655855d2301af088b949f4bee2376bf60eebe8b8e06b68b01",
+      "bef225ae3095ecaf282e186c5ca8dacc2da5c93756ab65e32940a7b4c6fa4aa2",
+      "d183fd104abebca537cc7cebaad6d455645b4b015af356db0ae2ed0e556f19e0",
+      "e36664116e841c8f0fd62b981a5ff018f67cba3571c8964e38c6e9d8da47ea14",
+      "33293d89be56426932cfbe03f1f9ed556669c1358e6dba27edf55b296b3a057a",
+      "10c3fb37df1db5767094b798409af1e3c5c4a748caf5dc8d02972e85d276889d",
+      "c60f7669e451dd44f9ced4f723496ca721659da39a862db5f27fbb9054dee3ed",
+      "4242d162617dfa515e26f6507eafb4ee3cf8a16d1d744480720c159d1679fd58",
+      "49abf031eedb1828af91d985f3716e5385ef0c52556beb2a707344e127a82817",
+      "9db4e4e255ea21ddb0eb94bf33c234b733c9f4c689c25b218b123c8419ad6548",
+      "d4a055fe2a41a33eacccd8e99d9409ed3b6a69c2c284b0be609c49d8ed0342eb",
+      "c183fe2c6538bb3c567f126c6a886777768f8c28207e1ecbb51f7b39563e8070",
+      "6f70896baa60e7ad7f87c7703248e6688fff7355a85f5933e0f0208148c4369a",
+      "96bbdc9e6449e1c9f9bf7dcd9a04f09fad665916435ccae02e7c332c7012656e",
+      "55f5491ca36bbd4a30fa0c93d8c0094bee7ea0ed3f5272194f02e199ce0a753b",
+      "da65cb35f9b3b4d6f81a71ca465fa2b3e7679003b150c79a981cedee3ad03715",
+      "a2ef6064ba83752593beb64f94adae94c1f31ff9b2141f789203b724a252c3fa",
+      "9adc96364ae5476f4f99153c662b028f5f9e641b9ef4046fb2598727aba4a280",
+      "872063cfd750077f4e3137f44e030491cd56684d9a130ff2a795d6d6b66bd979",
+      "04c4b2399847e4f383693d69f6ecbbf8cb39eb4470e9a4031db22d19fff5a7ba",
+      "22dabf7cdc06f3ebcd21ae986e759c99d31e6c52da5d2e9d8d6c5c212b721d02",
+      "1fd194d8898eb078666840155fc84f5effca27d1b26372702e4c612691f7550c",
+      "4258a300932b5f833b5136a801f46cc3bc9b35000247dcfde1462960af8f9696",
+      "c4cb48a9cd697b1a892bbba3ce77b858b6775e16ac2326fed716aa2b77bc41c8",
+      "1899010854eac30a0ad08bf38d54c14c8521b4c7e76a81632ce64ca0233d68d3",
+      "971d7e71d236ef3addbce7d928e585afca0b3fb625942882049be4e91110c8b8",
+      "a68ae405fe41a4e9baa0d2148328f3619e5fc085ca63673049bc09552a8e8e55",
+      "f165b0703a69463df465a9e9e89eebe7530e656ac8cecd517b124c899d32b330",
+      "7fdc69fce48c7df005ad4722b383af340cad28bc25a79344c4a24f5c98f0c8b5",
+      "00e7eebd833d817c27b98aef410d40f8f841703a100dc185b1e9400ebf5f21b0",
+      "a6f9fa777fe7cfc1293248ca7ddd9cedb45d73e7735d4bd5750b0e4acad4b776",
+      "03b0f0dd9aa2c26c582a01cfe6d00d491b76261159300f500e31f9abb91a7f4f",
+      "f1d53aef8cbbc54a2dab22ce7e057bbcbcf6c53e9b61907780b6ce65efae2d63",
+      "084984a42114d46c50ce49e6cefa7abde4536fedc6705dbf238edb46f23b2d50",
+      "039b0a08e4766f45af1a095c6e4bf67c8ba8e6074638cb1a67b592925d39df88",
+      "e5965ed53306c1ed1c9fa7ba6d2a74ad7d13784ba9a20c461c94e5688702b6f8",
+      "e2f1f92b673b858cf30c53d7986e84ae8b0ba1ac58151c195edee53f88c8f329",
+      "252ec0288607ddfd2e546c0be79ed7fe90aab8d6424bebeecbefdcb0dec2826d",
+      "53e08852822bcee147f3c7cec31122afcc67956ae1ad4e669c0f2b54cca49981",
+      "513eb44f16222ba254383558cd562d0daeae0feb3e98a5b608db386136f220e3",
+      "49fd8432287e141f56e6eca0d9e184b0fd68f645a2757287672df32a7a38e14c",
+      "4c1690647fc035069a26960630a479b47df860a7c00f3a2cb6f66137abe27ab7",
+      "7bd502a2cccab6b37595f12789c5be35be63c3d5da2cdc6f8fff6b096ca7455b",
+      "87c97d606e6eb8057f4fa26cf59288e76dc82205a51111d1661444c501b0666c",
+      "7e6530d86eea2b02883e083ef3daf9daf6243c6fcc2e1d31df258b2a8aa5d3ba",
+      "a9c36a3cfc3af04b20237f78f6da727b445b9897784f20b96be66e098328fb2f",
+      "066b403eccac687fb0307b450e13753556c4e8cc8bc4d3e1fe8a84e34fa0d575",
+      "d0e3fb006b3306008f6cc179f7d3e336ce5add0876ac1a8a1ba164f10d8feffe",
+      "d9c82825fee7274ae7cdb04b25506db806d77721fe7e0300c5ef7d1c467f53f6",
+      "cc3eb5a93ac3e59297884defdad2353f0bb7d3e5fceb30335e7b672a633b010f",
+      "776f6a68f20d8d7316352a6fa41e2586ef9070e28d9a1944d657d286e63b427f",
+      "67632636cb1861a8df3142c2495e8e2dc25a2a1a615dbebf46b5dfdd76753779",
+      "b48ce7fbbf6367273c3ca01876641a03e8c8a6a07b5043af7ecd206a7fb94c8d",
+      "c3ac67d407aa3efa62eaf38722458e9a3ca57f805994b6e3803fad3d758a0207",
+      "70ad509682579cb15af94411cec7d726b81b9a985157da67b46d5c21a479bc38",
+      "fdfbcb3151a3c77468f6e7d43c0b736a7d4f7832ffccc9b9e7e11dc3ce0ea239",
+      "69c376bcfad9d7fba8331f5c8f8fe37ca1b72c1b777e30185a4643d9c8dabda7",
+      "53a82256f0c02463d2e1a9db0f37806e9b5d11ff8c10574a9a97895c09ac8888",
+      "d7a1c8fa01d0f2975f556465c42ecb6d4e90d77c1ad0b913f1f8d758f1dc5b85",
+      "706e69471e241d428b66daf2f5c6ae7c3b2c97dfef9c08c78881fbcbc190186a",
+      "405346ee7cceb559bc4078bc1edc7335ea62feb4a7b070b114da8062bca630a8",
+      "e7cc507c6a443695a28d1370268c2b0d1526421cf5bdc7633a369d24082b7df9",
+      "24b1415f71f89da73ad46a2816235962db50be2087033bd5075352786eb4ed2d",
+      "85eb59158e0ba9173d4ec1bddc195556a79ca93d0827fd5870855c933140acb7",
+      "8ec35fb54c31bc38dcf1c4e182aa92f95ee756a7d7ff42ea2d16198a906b8b73",
+      "06ffd82391004df78d3152a01b651dfa5b30f2050fd7dc4d34a5e02f52737f57",
+      "fe5636499fa0d79e85545e43b470dc79e703b75db03ef0a36c21b6437a6f09a3",
+      "a1a7d3259e2e32370ab08b2ff36853d54f60b87bef0cdadc448b873e756631cc",
+      "627b0c6619fd73a32d72670cb2155e9397958942163b3b11777f7a4f98c17fcf",
+      "1c7acfef0131b69213e1f9ce9f7726924e3400b8f03bd7f1d2f602daafce72ed",
+      "77862dbb2ff86083dd21859b61b28e75f1cd456dbbe71d3ad1fea26bc616df80",
+      "1a703acb42f4ac045bccc5e039fb5b50beca70c48bfe31f9e30c5218e717b017",
+      "4c01deafbe706ce8a104563469b250e869d4a7db2d19b5aabeb2ae1acba65b62",
+      "34410bb6981ef6240f36c05a7e47c3ae699143e3d1fb57f1274bf87cc470ec85",
+      "3d718bf4b666851679a4a3d3b4c9ff283c3f2053e5cbabec5a82c2732a50a0e2",
+      "fc3e4e6fededee0c642d41ce7b03b235717c8d5412e979ae3039f0b3cf5aac40",
+      "3762edd755dabd044b61021f366d40f5a6fffa1a17f800218e043cf1e5f73ae2",
+      "52e2f02cc9b15f375b76cd1b0daae76ff935bb819ffb2f305fc134b6265a82b6",
+      "01dc6f83b24fb89c0b92cd9923873ae3e2238e553d3266e1ea8c1534862d10fe",
+      "de0e608fcefa51a9e5d4d0186944909efaee1ad4d26f59fd76ac069a3be471d4",
+      "0c08b2a836fea579ef5d01eddcf38185977d3c2d5211c85b782b423dc1203d06",
+      "a9ca0a5be89ab34d1bb17eba68cdda0ed09c7ce6582e6676dc4ab387b1ad26b8",
+      "0c58fef3fc7566e62fdb70a0e4d963efc89ede8f5b04169b00af339bcd974bb7",
+      "ce27fd27254e86473950e5b67b90239216885abd4e97e09ca8d7422519b8763b",
+      "26b1e28e0e4f9cbcbed439ae6440af47d205a1792983fd560d5ff61442b166b7",
+      "0d8946d3a3c6d76198dab84340b6aa22819bd9af4a948ada9ce8bbac94b0b91d",
+      "c3c57656d44075dc3b9b2ef2cf0fd38512f50cd6845f58b892f14f8f57aa3c4a",
+      "a49a974f38aa7f7f539e3ad618b7e1260d9eb5863af8abc700a763ecad12d5f1",
+      "118facb1b17bc49e0e0b819608ecea49dbc0055ddd547730da573876a4e72c2a",
+      "9de6232ece1afab5f53e86d7ec3a3833895deeac2e28384d3f1f97395b746355",
+      "83c12a6f7105cf0267b0a1f3af532239895b4861d1be60e3d50d1e3a8bc1c5da",
+      "51296f4c6f60f9d61d4ba625bc478bcc0a5c14ad8061eb4dca96f7b7f012e477",
+      "407630f576797112131ef8cbe0cf98a6c4fa42f391ba3a5981a0296d56eb8d56",
+      "f745875f1b80ab8e96751118ea60c3318469dab675e5bb926756714dcff463ff",
+      "b29041626cb2cef96d95943896184abde59838301be65b22744b97283af928db",
+      "810b17b5f500dd826264ae0ba8e16a84bea6e220dc3646dc67f8cb2eb7fd8ba6",
+      "9a4ea24cfa575fab8042ec63c1ad6c8def8b5e1fa6bf36c9c57cea21594c61f2",
+      "a5ce8bcd0e68dfb8aa1a65b73274f7cb0fdf32eb568957b3fc9864da664912b1",
+      "56788c91676bd947cd30058ee16e4cbc87e5e40dd40d850519af874e9c090f9b",
+      "a8855c61f0f8c3337617f3174445dd2d973e72cb95b4d6da7f0d667a586aa700",
+      "5172eaafb81405ed2afed0c15eae211d60ad7416ac110e94180d0215b83d9dac",
+      "c066f689a7cf657e760cac785101890c61ae2e13444b77eeb0904cda8a090fce",
+      "f73400543b57e59d596d102831dfe5636c8103c68cecbce7647819367fc00ba6",
+      "4daedf0a3af361cf7a3e71e8bab5298810fbfd97d91d64e710f731d69a6a79af",
+      "67c87af1fb45e3b7bbabf5cbf328880dec5c8f6d2a4049d838ce178e3fd36f4c",
+      "1f694b4ac3f18e87e74f2bec8c7fb3360bccda2bdfba1b9ecf525d5d21793a36",
+      "b0a5d7acffef9b9de8288ef1a192799ea0ade9e35dde9f7f72c1fb73e6d49ec5",
+      "1b836e011eaeec8d614e3ce3c507d668af77180f549fe44f072c71b075c9780a",
+      "e6ec43a812d78b0a16d15865db85a271d3b2b630ad14cb228f1a3022d09c0a2a",
+      "e5776e31cbba6e5b52f03f8f796334b32bbbfe53dc64fb0a7da9cc0d0c8c15af",
+      "38f01d4a1e0ef4e1675da54421b2c53b8c9ed2f55c6fec94a2bd5c025089ca06",
+      "2ebbaa5dc5b9d4e442aebe27510ae2131a932c8e6e58bc24cc87eadb0e95a9f8",
+      "8cc6d431fbdcfc30d5df98c9a52fa6323dfd2964103fc56c0449a4d7f6f0c4a0",
+      "13698457d39334ea6beb2828e7012d90c6569e91de5ee8a8f1c6dc3d907fafc2",
+      "125417203a011b0057c69b754347b4c0eb618525ef1522fc11950c22fde8933a",
+      "b30bf26aaa540e0ad586e73418c8dd7861f8fd3efd57e2bdaa9297b48ba05b54",
+      "9b47365ed2882259ca5c5193c277ee7ce247ded6f89d2309a3820ef459a52f85",
+      "82abe7b7b831f3f4779260687823b5b1df6e347f7a37d61671dd482a7e0d5c2f",
+      "3a36913824a3caa73cc70c25a97e49be4262dff819ed32c5a31ece0918bbef06",
+      "ed94c69ee3b04fac7e6387e2b9769d934d8e37176b089df87ca66bc987f5c1c6",
+      "cd4faf37e95e75fde8c67f386c8c5e9b428d345c64532702c355796d43cb2b34",
+      "70a19a26d4cefaeeb32ba2d5eac938c26988cbd03fcb329f713ef926e3cf807a",
+      "5d50f91e912c6aabbda512aa17b8e63327764d9f2860e487d4d49dc88a07a846",
+      "6fbb9ede488cccbfcdc454cb872d936ffd6a8552eb0f7bf1efaa8aee007fd819",
+      "eac35c9dde7b77c444db7ce45dea2b440bf08d06777b4ba24a906abd6de03a09",
+      "113b829c339ce5003c1fedd3deea0d9346d520b537c71caa56e14df2dbfe521e",
+      "b2c457fd47209a4ec9f3760502ee645516d3253fcf13c60328117f6d61cb4e5a",
+      "f23774afc66846dfbb04244ae084d9418a3308cbcb7f21f7451278b9e1d0fadd",
+      "f9dc14f6f60ec0467d9cb5b2f3b0a426bc2cf4e2aa8197658ebb0b1d2cda9757",
+      "2c76063500ff96728bbeae40449d42319ff93c7b06bb0ae30c5c130c295461eb",
+      "6564be328a74280ce6bcd57a1d33fede2e3e9a4ae3a6d09fa34fbc6a68bc6aeb",
+      "aebe06c973089aaacdccacabc93b6e7d053d0407eaa6bfe12d53b3b5ee7f4924",
+      "e89f974156045540162004b6bf596f762c7d7d3e1fd0aeac1336b2886ccad5a6",
+      "645ce170a63fec9a85314f2e8e7130c25585c2aae23a5565aaa90fba2f4e3ade",
+      "e0ee77ca0b098da8a6749971ced134b6053e1bb76dd15ea87f26f82c961b7945",
+      "64e7a26658458dfe57efbe044a4aab380de0eb15eaa9b9f8cc45a8800115819b",
+      "426174dafaa2ee40be93a3389ba172543c81abd902d98d98749e3ea61d1a336a",
+      "cae3d05466690ade2c74f843b18391928b8fa6a944a21b5c1d48403b5985056c",
+      "b8a705c935abb5730b6db35dee0e1f387ad0612f99cd527d9c1c39b0f6a14473",
+      "ffae250be4c5b37fd797c94dbce0523ffc22ee95b84e0e602be1d3891b03f85e",
+      "a3989313d8d4a72f01a8303d326e76146b20e4d15061b6eb68a4f1a563307656",
+      "5433f7d533abf594f4df7c22dc31b724a0c9fdfab3a9b2ca29ffddf94aeaa915",
+      "ddcf87cfaa64a5423c8c5c4250d0115c1f89fe76e1dc184eaaa606c4405df117",
+      "f6400ed9391d8964dcfa37f447257fcb0f8ea8881341b1a433f54a68845f241c",
+      "4475919fb13e3fb083ab91bd452d39d882121f5ff7145d3cd7ce003985942359",
+      "819f45d1111a7d286e713d282ceed879cc2133228a4c382ca7c7749ba64cb25d",
+      "934fe2aacd59604320f37c470ce44c696bc491fa9d627bbc31d23422dd9fce0d",
+      "7568f862f7d7b10ec87903d632c3a4a3cc2f615b01deb76ef764e0307035df3c",
+      "3003d178b5db2fc0e4bf780162069a90efaa92eb676bf7a071d5b97e72fb383f",
+      "274c2a897d5a91a706a0ef6ed9e10577e71e7e205002c4900b66b91c39941a7b",
+      "cb2ba67cdd61a4bb076d80d7528e5f894246b00530aab866e0a791102e3ebd63",
+      "8df8b47e069a6d0528f5fa5e14f2e4bbd528632456d4fab4ce4c5ab53f2fd54c",
+      "6cb0871aff9861eecfa9d3aef5328888101c24741797fe3043a1e4fb2f52d8f1",
+      "0de6e06aa99ef4d80015f5cead69b5cc9b794c5d3f73bae82adb26fdd2d936f4",
+      "f5e7c69f7da5bc203f62ac688e9e58ab53627a49d7861b5a70989dfeb6e288a1",
+      "488bdccebc20fa24c4aefa9a4dbb3eaaa69b87d06a12f9f8666e0e9c154c0f66",
+      "36e5b90992d1a92751b407c25a33dfc0da3d55d651a80e0114228cd4d5d05ba0",
+      "0d69802676e3fb269e148644a21dd3e0eb0c7bc6f230b9c51aab3baf44aefaae",
+      "8065839916993ab3cafbe56de355a18ff276dad1203b706a49c450d45f27b870",
+      "954cdfa7e4b0c1c00be7c6c6baf2bf2471b6b5e5819582a67081ec59e0b54b44",
+      "0272f35fbdb068990b201dc54467452b5264dd0e30c4c310fd6ae18aa1ae3bcd",
+      "88bccfcdb101e2c78fe89860ff093cde5611d2fe9f18aa477bc0fa152b72a17e",
+      "24fa4ab85d0fccd110ec12f6248568e3900258c24cd9128c93ca76a04bc21928",
+      "cc470922a42d00bc8706afe32c17c0785cd685d1af91ee2c018982cfe6d22bce",
+      "9a6977d49e05dd4f5e320913dcd839ce0db5a5d3761290aac2be08d899df347c",
+      "29d5acf4398309a3c2f7b0c5cc9c097b8412b8444870120dc28e14907708b3b9",
+      "ddcdcab10df02da8e41b71ee2a29af08483ae57dbf6a887f10ac6ad9fa365d78",
+      "dea9a4266dfac39e6ba22de93fd65c20725405b60a1cb423a0981a9e65c81ae1",
+      "2a2dfd2a531ae279e633fb91cb21f054b6eead06bd0c065ab7688b756797ecb5",
+      "3648f4e73dd178cb9b5ac8f54179035d8b0a3d9032b8cd5da00e3c08cd4eb1b8",
+      "20ebc97a75e4e90ffc2d502f5d48b8f143820af178f715b3407081aa17bd388a",
+      "4f002ca705346a3af27971ceed0a580c7c75f15f32ccf639d73b8c3b469f79ee",
+      "20ff0b036692b06454aaee962c277bde5e96aee4feb9f8a58c4fdf79c110d8b3",
+      "d94df2cdd765848845e4612a90fb0a510c8be428f81507e93f5747e53c5fdf41",
+      "8a55c92f1c28d4757ebcfb75211f4e4511006904596dae372c79de0dbbf840af",
+      "e875db069de8c20e1418e1a172fe402bf25947da2b3fa3aee7342e8d0725a116",
+      "07ff96f7bdbddb324f2e188a874da8258f24fb48612202cf0a1eaa3cf5f1f62e",
+      "fcf11526bb79a600447f889558cc06641249fd5bab6c5d466759c4948b240ef3",
+      "27fee9ef41987b5374b38e3c3cf4f69fc7f790ba760f4bbc941ad6b10a601ac5",
+      "34923a97e3b0c91f70f4417002c2be4b457945688a4a8e2236106628291f044f",
+      "4a33ff2a3c2b74b827b9c8d5fa64a5f5064d9a76468e768b2bad290f1dc795df",
+      "7f914e1479b1ca1ecc3887267cd26759eaa1088f4da970a51bafd80fa21d8e62",
+      "d0514f5cc5b54c8bcf4453055cf96d908c8384d62fcf5f97046906c678dbe004",
+      "53affa164e456e3d4bdc8cb91d986b3b08e0011b6039578bf961eae7e892bb86",
+      "777cbf5d2cec1893365b48e7f0a858732954fb202a2ac1ea73fa3b6ad988630b",
+      "304885865fcbb2fe75565f8a211618ea6f6b690b056c85abfb401da06c933edd",
+      "bbb318af502f7fb60bce406fe53730ee8eed1cdfeea82902c66f715f22fc2ece",
+      "34ba571de95755703d8de21b05b6ce54667e852dfa3857032b172763c787ac18",
+      "08d2d051d326bf9ed2cfd491762ae2385fa098d5ac1435a1ee70f54664a1ac89",
+      "f9bf6dfc4c46f5dadb05d82167a01f6b2d24d563f9424f3944dfd9886529e2bf",
+      "960b3baa4a7413ee8d97c3ea766bdc0617121c1c3cce67d98e7bc3f831fd91c1",
+      "1b66326af9e06a68a37dbf451d71b052cb6a86541a5583b23138ec32bfd30664",
+      "5e6860a93da6a5e724a57be0528041027c55b2a90ae84597c941f12372f2ef90",
+      "e1b3c3d869db40de8c07c01df42621c2cf710cd5345681a7795e7335c1e32f7a",
+      "b809ced56b4ec9217a2c9515590dbd5994d7699c4c0047fc7e71dc1eb4f067c0",
+      "64edb567e586246bddbf0105f006ba767d0cc90a29d24d2b5f81e9378d9c7264",
+      "b16f8edb4c33ff87a618c9d1fdef706c4d2b7bd31357611270e1953d4643713e",
+      "0b58d7adb0e3ccf27a1e943f67acf8199b3379378bdcda07a0936aebed1798ff",
+      "5923dc6a58a592284fd21c2488cb8a2be97316d01bf90cafc8d0692129e9ec33",
+      "bebca4a722e561f115ecaabeef8fe1d30b2d3c6c0d325e477d0bf0e7bc286b05",
+      "58f4b9bb31eb7478425f08e9ac7837e1ebec9acfdf56d14ac4ee61e6f66b67ec",
+      "cf138bc6a8dd966f6729023ba24e6c7064ece2dcec1326685ee9b93965860b54",
+      "bf58754cbcee7cb56638c5758d8ab8a8dd4f3b4b390316bace44310490fbfa2b",
+      "4d9d0a28d86a64b758dba8910d71b9a589a5cf3e278ca58745348ca11f1b654d",
+      "8c247f35635c8033202088b455a8ff92299dcee7d2ca11d42ef66a7004276c7d",
+      "68d9f0d41791f572e96d370c5de5ab674ec6c2df8244768a830b7061c100f0f9",
+      "b00589b40795bc92d9a6e440e029d9f79133c966e6bb571b8e16acdb08dd1e47",
+      "f609377c5d9c09ffc2095c489f86f25f2e7dfda8963031a2860b61dda1bf5e9d",
+      "ec3e169eedeff05eec0480588924d4f3c5fde4137b67e7921d8b822383e65226",
+      "be01640562713d8a4effd846bdba47e2e53f2625c5889cccb21da4ae2974ebf1",
+      "57e00a27bbf25dbab63082d4071aacf579884334c87997483cdbddd08684b554",
+      "30cc67dc74377b4d6af4fd4397554737dd51e8be956219c56a8096338fe267f4",
+      "63f79c3e6f3546b1516ed5cb433d2e6e111ccca096c9977d88e05cfb1784ed98",
+      "05957c7d2627bfe414444619a34e7e6d9240be18b0b6d7b61bb1cca08d387e81",
+      "aa735a42786804ff927435d28186d074700294f09f75602e96a68ada906f27d3",
+      "bc5f97b8e4dd616536f8b440720e71cb97da50a63c482245ff030d2d914bf759",
+      "3d89b362e2102d168c30b54fb01003bbbff2b141347df9d5cbbd8c5f6fb8b091",
+      "79a6adf06e9aec8baa61521db39d7bdee21466177bc5fa5e1b232b81e79067ec",
+      "75d0418a8c62b599c56764dd3bc38a5660da1ee0ab8cf2f39661641e1f814bc9",
+      "3909c8094951b58f6b1fc6436f52554b655b9a9e033e904111fd8db4d00dfc4a",
+      "e6f7e7c6703570dd3090ec75dea88c38d157ce4d451636edc69eb9ad1e0e7107",
+      "2ea35bc4f33a57b0f61fe302be186326f82a23c95a10f5f1351cd3134516baaf",
+      "0195e453ff35e6de1d79a02de551067444fe33bee3ae1dde0b89a97361cdc626",
+      "85d837acf19010b43689f5db48a9985c5abb7fb3e2578973b3e07d43c3e2e374",
+      "c01bd69d8616c63aaeca8e3e6a996336c27bf579cdd187f8083bd2d46b1576ec",
+      "9e533ec9372ee5bc3096d5b7505222f26faa44f5a67fb5084c8219dbcf264e15",
+      "1f2b206d9c866fe8e4753f40c6d64b3d17ed92aa0a99554b8bb409dba5a8c6cb",
+      "e625d9ca205e9e25b18a38a5c67a4a5f6f741598902eacb4e385a1b2799f0349",
+      "eb297342a9037dd864e63ff42b4ea105a5bde52f55b547874c33aeb4f35a334c",
+      "ad249fc12427e0e65d8695d09aab320ba9fedb5bcaaca3a197f9491c54b137ef",
+      "124ea3310f7071d83453146da5244b8d2a558b5bf74cb8addd8ff6ec1b12850c",
+      "b39b925e5c727b5be4463bac6196c39d6487cf4e1be068f7081c7a199727c607",
+      "45859f62272853ffa110995505e347af766f74c842a845c9e0971261b8b0df89",
+      "c474c2ee452fcf985760bb22cf318a76a01179b42fb7d521b872856305d380b3",
+      "a6c5c15cf9db5560daf6cd89a1c111ffdea886ea1555e0f2b12f2a60c373cb86",
+      "d266e0f9fc458db02570ebbb5a822fd5d4c3f43f346f005ec88a10fe21ab81fa",
+      "7e93a28946336d212dfc40a95493e7a08b07f7b2d45538fde1c5ab232b829a64",
+      "894833bd31c76fbc793372cba119c2af2c308b9f85346ce211398ec10302668a",
+      "d8d8e5e371744eacac533e3fa08ff7bbee268a4e79314c03908ad3abc6436f81",
+      "d03de1fe991d0c624f99d640e9875c512d604972745b752c691d83b4646a4334",
+      "a27f447245c93cda047b74a3fb58ae0812644a199799d0205b7b5aaabcdade80",
+      "e4649f0f130a901a50870f2481e56fd20f87f772cb37881a3e9bed001916d371",
+      "01a78d23171e6a41d3600c4b499134a106fdd7a9408550f5c677f8306ab6fe1b",
+      "b0501bf03cd1887e4aeb57383af68ccdcb2e165e117f092995a138c86c41ca80",
+      "6f18a4c4d96c977b4254f35862efc32ca129171a115d29d08ac0163efa11fa0f",
+      "ae74835b95a5eaf0ac0a4ee76c8b3c2c1a5e815bf4798cb6dda7792eb883cc16",
+      "179b1f79c668343a2c85194ad63800473fbf850140915d768ed33f558f53e623",
+      "be116ffe39178aab084f35ad2d41decb0ff15077d5b86cbf465fb629195fe550",
+      "e25a03e41cbda10cdd26c023a796fb76f9193007687704f481058761eb3e93a3",
+      "f74b82f51fe3fa2c8ea387d72e3354317d283428ca452fab3d984185d42c9d82",
+      "8061174e2c1451bcc9f55ec63afb73200871b370ef9923af00013bc5c69a7a42",
+      "3727564935c372e66c729562a073f24d666da6dce699e5a1d79d2e11a45ed765",
+      "af8c1068e48f3efcc9877d42907cda344d6f2b8c4c969ee689c738865605886c",
+      "feb59fe823333a7645c4249cc3029bc8a1db4aa7a6a071eff5c0f1566f239ff9",
+      "bcd0f354d6cf10330d91690ed09e9cb75ed23676559d1b9c981c5d654b0c58f8",
+      "f5ca51fe557c984d99f263fad1cdba3126a7c46b7e05e6cdab00feeea6eeb82a",
+      "26b5cd5b6fdaecab04aea4060fbf008d56a907364999ba358c3e5fbd1561403d",
+      "83f13b6109b56ad427c89d53862fa0c73a00aa89462a98b2055a16561f449c86",
+      "68ede96d67638ee48ad63808620e51572ba49adec414e58ff3dfbc94a44e4c6f",
+      "a3c3281668c034da515b6851b66ec5ffc378ed6aa02f6217ed920f8249ca9349",
+      "4ac89a7ce1c14d54010abe9bf99d3db15f73356e2aab7181eda5102bd5013c4c",
+      "4ec33cb92d49df875ddb44d76ef2bacf145b72d3be789e08ec77eb39eb9da66f",
+      "be674d38629b56c88a310a2534c897c6f9e034dc6523137a18bd01f034a834f3",
+      "5506d43f0f5854ca8c4fa2c5c58fded35f441c233df5447f4a97e766bdb3a1ea",
+      "80ae4a032b0db94f6a696977dbcb8575abb396bff24ab7bdc721f0bf506e6686",
+      "8a5dca8d357c04dcc8f8e6d556b1339b936a5916f475a84a0a0633f25cab7383",
+      "742736665edeeda290540586fbe63d70aed9ea6686eae11b5a909e62f1fa4e70",
+      "338e3efffe0bc017736a6efe6f7cf37c7c11f0358e575e3b6c7754135456377d",
+      "df960a5c1632d3909684807acabcbbd5040d8a2aec6cf1bd1e77f818978e6fa5",
+      "3a3b4ea9d257ba4b6807414fd8bace5a4d5ea00c3daaff79a9e628a30de3343a",
+      "2b01429e8e90b53c8d71ddb69c78a581662f3d732e2f790d75cbda098f2d8194",
+      "700aa05ec4149de1ec30a4a11e18f854e00b41df1aeda2f1ea62a28119ee5003",
+      "cf7f48d7bb5bf00bf78fb99d631b38004a683574770d04886e10585f7d191f8c",
+      "d80c67914195a71e5ec35a766fa8b41eec4f5d642e70767094762d18e267a6f8",
+      "43a9b54a6a947890748a2648ea4594f0f585c7fa2f7b78a1530b9d3fbebdef98",
+      "7a815f8626a0e26916b69a408906b4bfe07786121be0aa162af3b29c7a2f05cc",
+      "83146e92111ffde59406a9ebc0a956850344cf77c1a02732a46541c7a43f093f",
+      "f88ac84f2802bb4561c1437a58cc2015bd7c4a749a47db90568173a11ff3467f",
+      "213bb7dde221a9e9b004cf06456820a2be6edb4cd391d620642ce71175d3993f",
+      "e32110d4dfc095cae3b98a7eeffa12474f6e2d77f12f29f08ba384077eb84ba2",
+      "74b193df8ea8cb458f189a1bb480efd7f6308798dd240cc0fbe34cf43da744c7",
+      "0a6632596c43f86f4b6585960f8b0b40277a9067959adb85368b3dcfb528d2bb",
+      "4da48e5acacd276a73b22620f016189848ce8b97d12bc55b93a148a4455be589",
+      "58c5d8d12f4a5daeab0b1140584b0b5170cf12830982d529f479abab717cf7bf",
+      "476c7efd7bcf1ee54358922e8941e5d8e047db26b8c9be88f72c1ae74191c132"
+    ],
+    "seal": "63b2ff9a2a39607ffd9495d184cced5dea24ac94cd1b11897318afcdfb36c8f4"
+  }
+}
