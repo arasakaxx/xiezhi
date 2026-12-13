@@ -116,7 +116,8 @@ export function summarize(log) {
     points = [],
     pastes = [],
     aiUses = [];
-  let typed = 0,
+  let resumes = 0,
+    typed = 0,
     revisions = 0,
     length = 0;
   // Intervals track edits to pasted spans while they remain at this location.
@@ -160,6 +161,7 @@ export function summarize(log) {
       length += n - size(e.removed);
     }
     if (e.type === 'declaration') aiUses.push(e.purpose);
+    if (e.type === 'resume') resumes++;
     points.push({
       at: e.at,
       writing: clock[i],
@@ -184,6 +186,7 @@ export function summarize(log) {
     points,
     aiUses,
     ai: aiUses.length,
+    resumes,
     largest: pastes.filter((p) => p.kind === 'external').sort((a, b) => b.n - a.n),
     paragraphs: paragraphHistory(log),
     days: edits.length ? day(edits.at(-1).at) - day(edits[0].at) + 1 : 0,
@@ -224,6 +227,8 @@ export function describe(s) {
   );
   if (most >= 0 && s.paragraphs[most].rewrites)
     sentences.push('定稿第 ' + (most + 1) + ' 段有 ' + s.paragraphs[most].rewrites + ' 次刪改。');
+  if (s.resumes)
+    sentences.push('曾用匯出的歷程檔換裝置接著寫 ' + s.resumes + ' 次。');
   sentences.push(
     s.ai
       ? '學生聲明使用 AI ' + s.ai + ' 次（' + s.aiUses.join('、') + '）。'
