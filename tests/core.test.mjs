@@ -389,3 +389,75 @@ test('ordinary paste accounting, session boundaries and discussion text on a sec
     '分 2 個時段、跨 2 天編輯，有效寫作約 3 秒。歷次鍵入 4 字元，外部貼上 1 次，共 2 字元。以這兩項新增量計，外部貼上約佔 33%。最大一段外部貼上有 2 字元，之後在該範圍記錄到 1 次編輯。定稿第 1 段有 2 次刪改。紀錄中沒有 AI 使用聲明。',
   );
 });
+
+// ── 換裝置接著寫 ─────────────────────────────────────────────
+import { resumeDraft, resumePlan } from '../app/core.js';
+
+async function exportedPackage() {
+  const log = [
+    { type: 'start', at: 1000 },
+    { type: 'edit', source: 'type', pos: 0, removed: '', added: '雨後', at: 2000 },
+    { type: 'end', at: 3000 },
+  ];
+  return pack({ id: 'd1', title: '河堤', text: '雨後', log });
+}
+
+test('resumeDraft continues an exported package and marks the device change', async () => {
+  const pkg = await exportedPackage();
+  const draft = await resumeDraft(pkg, 5000);
+  assert.equal(draft.id, 'd1');
+  assert.equal(draft.title, '河堤');
+  assert.equal(draft.text, '雨後');
+  assert.deepEqual(draft.log.slice(0, 3), pkg.log);
+  assert.deepEqual(draft.log[3], {
+    type: 'resume',
+    at: 5000,
+    events: 3,
+    seal: pkg.integrity.seal,
+  });
+  draft.log.push({ type: 'edit', source: 'type', pos: 2, removed: '', added: '散步', at: 6000 });
+  draft.text = '雨後散步';
+  const next = await pack(draft);
+  assert.equal((await verify(next)).ok, true);
+  assert.deepEqual(next.integrity.blocks.slice(0, 3), pkg.integrity.blocks);
+});
+
+test('resumeDraft never moves time backwards', async () => {
+  const pkg = await exportedPackage();
+  assert.equal((await resumeDraft(pkg, 10)).log.at(-1).at, 3000);
+});
+
+test('resumeDraft refuses a modified package', async () => {
+  const pkg = await exportedPackage();
+  pkg.text = '雨前';
+  await assert.rejects(resumeDraft(pkg, 5000), /完整性/);
+});
+
+test('resumeDraft refuses synthetic demo packages', async () => {
+  const pkg = await pack({ id: 'demo', title: '示範', text: '', log: [], synthetic: true });
+  await assert.rejects(resumeDraft(pkg, 5000), /示範/);
+});
+
+test('verify rejects a resume event without a seal', async () => {
+  const pkg = await exportedPackage();
+  const draft = await resumeDraft(pkg, 5000);
+  delete draft.log[3].seal;
+  await assert.rejects(verify(await pack(draft)), /格式/);
+});
+
+test('resumePlan compares the local draft with the file', () => {
+  const a = { type: 'start', at: 1 },
+    b = { type: 'end', at: 2 },
+    c = { type: 'start', at: 3 };
+  assert.equal(resumePlan([a], [a, b]), 'replace');
+  assert.equal(resumePlan([a, b], [a, b]), 'open');
+  assert.equal(resumePlan([a, b, c], [a, b]), 'open');
+  assert.equal(resumePlan([a, c], [a, b]), 'copy');
+});
+
+test('summary counts device changes and says so in plain words', async () => {
+  const draft = await resumeDraft(await exportedPackage(), 5000);
+  const s = summarize(draft.log);
+  assert.equal(s.resumes, 1);
+  assert.match(describe(s).prose, /換裝置接著寫 1 次/);
+});

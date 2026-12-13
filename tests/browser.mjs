@@ -84,6 +84,15 @@ try {
         acceptDownloads: true,
         permissions: ['clipboard-read', 'clipboard-write'],
       });
+      // 模擬「瀏覽器不保證保留資料」：記錄是否要求持久儲存，並回傳拒絕。
+      await ctx.addInitScript(() => {
+        window.__persistCalls = 0;
+        if (navigator.storage)
+          navigator.storage.persist = async () => {
+            window.__persistCalls++;
+            return false;
+          };
+      });
       const page = await ctx.newPage(),
         errors = [],
         external = [],
@@ -211,6 +220,8 @@ try {
       await page.locator('#ai-form [name=note]').fill('核對英文用字，保留原來的敘述。');
       await page.getByRole('button', { name: '儲存聲明' }).click();
       await wait(() => document.querySelector('#save').textContent === '已儲存在本機');
+      assert((await page.evaluate(() => window.__persistCalls)) > 0, 'asks for persistent storage');
+      assert(await el('backup-hint').isVisible(), 'shows the backup hint when storage may be cleared');
       await fits();
       const preReload = actionRequests.length;
       assert.deepEqual(requests.slice(baseline), []);
@@ -445,11 +456,54 @@ try {
       console.log('首載後伺服器觀測', after);
       if (onlineReload) assert(after.every((url) => url === prefix + 'sw.js'));
       else assert.deepEqual(after, []);
+      // 另一台裝置：開啟剛才匯出的歷程檔接著寫，再匯出一次。
+      if (!server.listening) await new Promise((r) => server.listen(port, '127.0.0.1', r));
+      const other = await browser.newContext({
+        viewport: { width, height },
+        locale: 'zh-TW',
+        acceptDownloads: true,
+      });
+      const page2 = await other.newPage(),
+        errors2 = [];
+      page2.on('pageerror', (e) => errors2.push(e.message));
+      page2.on('console', (m) => {
+        if (m.type() === 'error') errors2.push(m.text());
+      });
+      const wait2 = (fn, arg) => page2.waitForFunction(fn, arg, { timeout: 8000 });
+      await page2.goto(origin + prefix);
+      await wait2(() => !document.querySelector('#essay').disabled);
+      const resumeFrom = async (file) => {
+        const picker = page2.waitForEvent('filechooser');
+        await page2.locator('#resume').click();
+        await (await picker).setFiles(file);
+      };
+      await resumeFrom(exported);
+      await wait2((s) => document.querySelector('#essay').value === s, final);
+      await page2.locator('#essay').click();
+      await page2
+        .locator('#essay')
+        .evaluate((t) => t.setSelectionRange(t.value.length, t.value.length));
+      await page2.keyboard.type(' 續');
+      await wait2(() => document.querySelector('#save').textContent === '已儲存在本機');
+      const nextExport = page2.waitForEvent('download');
+      await page2.locator('#export').click();
+      const resumedPath = join(temp, name + '-resumed.xiezhi.json');
+      await (await nextExport).saveAs(resumedPath);
+      const resumed = JSON.parse(await readFile(resumedPath, 'utf8'));
+      assert.equal(resumed.id, pkg.id);
+      assert.equal(resumed.text, final + ' 續');
+      assert.deepEqual(resumed.integrity.blocks.slice(0, pkg.log.length), pkg.integrity.blocks);
+      assert(resumed.log.some((e) => e.type === 'resume' && e.seal === pkg.integrity.seal));
+      // 再開一次同一個舊檔：這台裝置的版本較新，應直接開啟，不覆蓋。
+      await resumeFrom(exported);
+      await wait2((s) => document.querySelector('#essay').value === s, final + ' 續');
+      assert.deepEqual(errors2, []);
+      await other.close();
       console.log(
         width +
           '×' +
           height +
-          ' PASS · 編輯、IME、剪貼、復原重做、草稿還原、匯出匯入、重播、十二份示範、排序、拖放、離線重新載入 · 操作網路請求 0 · 應用資源連線 0 · 主控台錯誤 0 · 截圖 7',
+          ' PASS · 編輯、IME、剪貼、復原重做、草稿還原、匯出匯入、重播、十二份示範、排序、拖放、離線重新載入、換裝置接著寫、備份提醒 · 操作網路請求 0 · 應用資源連線 0 · 主控台錯誤 0 · 截圖 7',
       );
       await ctx.close();
     } finally {

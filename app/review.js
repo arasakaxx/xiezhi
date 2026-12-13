@@ -194,6 +194,7 @@ const eventNames = {
   focus: '取得焦點',
   blur: '離開編輯器',
   declaration: '新增聲明',
+  resume: '換裝置接著寫',
   copy: '複製',
   type: '輸入',
   ime: '中文選字完成',

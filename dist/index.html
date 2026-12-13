@@ -60,6 +60,9 @@
               <button class="primary" id="export"><i data-icon="download"></i>匯出歷程檔</button
               ><button id="plain">匯出純文字</button>
             </div>
+            <p id="backup-hint" class="hint" hidden>
+              這個瀏覽器沒有保證會一直保留草稿。寫到一半請按「匯出歷程檔」備份；換電腦時，用「開啟歷程檔接著寫」。
+            </p>
           </article>
           <aside class="side">
             <section class="panel" id="task-card">
@@ -76,6 +79,10 @@
                 <button class="small" id="new"><i data-icon="plus"></i>新增</button>
               </div>
               <div id="drafts" class="drafts"></div>
+              <div class="side-body">
+                <button id="resume">開啟歷程檔接著寫</button>
+                <input type="file" id="resume-file" accept=".xiezhi.json,.json" hidden />
+              </div>
             </section>
             <section class="panel">
               <div class="panel-head">
@@ -140,6 +147,9 @@
           </p>
           <p>
             草稿和主題設定儲存在此瀏覽器。首次載入完成後可離線使用，沒有帳號或上傳功能。清除網站資料會移除本機草稿，重要文章請先匯出。
+          </p>
+          <p>
+            換電腦時，在新的裝置按「開啟歷程檔接著寫」，選自己匯出的歷程檔。檔案要先通過完整性檢查；舊紀錄原封不動，後面會加上一筆「換裝置接著寫」，老師看得到。
           </p>
           <h2>作業規範怎麼用？</h2>
           <p>

@@ -220,6 +220,8 @@ function validEvent(e) {
     return typeof e.text === 'string' && Number.isSafeInteger(e.pos) && e.pos >= 0;
   if (e.type === 'declaration')
     return ['tool', 'purpose', 'note'].every((k) => typeof e[k] === 'string');
+  if (e.type === 'resume')
+    return typeof e.seal === 'string' && Number.isSafeInteger(e.events) && e.events >= 0;
   return ['start', 'end', 'focus', 'blur'].includes(e.type);
 }
 export async function verify(pkg) {
@@ -245,4 +247,29 @@ export async function verify(pkg) {
     /* invalid editing position */
   }
   return { hashOK, replayOK, ok: hashOK && replayOK };
+}
+
+// 換裝置接著寫：從自己匯出的歷程檔還原草稿。舊紀錄原封不動，後面加一筆
+// resume 事件，記下接續時的事件數和舊檔封印，老師看得到在哪裡換過裝置。
+export async function resumeDraft(pkg, at = Date.now()) {
+  if (!(await verify(pkg)).ok) throw Error('這個歷程檔沒有通過完整性檢查，不能接著寫');
+  if (pkg.synthetic) throw Error('示範資料不能接著寫');
+  const log = structuredClone(pkg.log);
+  log.push({
+    type: 'resume',
+    at: Math.max(at, log.at(-1)?.at ?? 0),
+    events: pkg.log.length,
+    seal: pkg.integrity.seal,
+  });
+  const draft = { id: pkg.id, title: pkg.title, text: pkg.text, log, updated: at };
+  if (pkg.task) draft.task = readTask(pkg.task);
+  return draft;
+}
+// 這台裝置已經有同一份草稿時：檔案較新就取代，本機較新或相同就直接開，
+// 兩邊各自寫過（分岔）就另存一份，不覆蓋任何紀錄。
+export function resumePlan(localLog, fileLog) {
+  const prefix = (a, b) => a.length <= b.length && canonical(a) === canonical(b.slice(0, a.length));
+  if (prefix(fileLog, localLog)) return 'open';
+  if (prefix(localLog, fileLog)) return 'replace';
+  return 'copy';
 }

@@ -1,4 +1,4 @@
-import { change, chars, declarations, pack } from './core.js';
+import { change, chars, declarations, pack, resumeDraft, resumePlan } from './core.js';
 import { $, esc, icon, notice, date } from './ui.js';
 import { openStore, readDrafts, saveDraft, setting, setSetting } from './store.js';
 import { bindReview, showReview, leaveReview, demo, preview } from './review.js';
@@ -13,7 +13,8 @@ let docs = new Map(),
   composing = false,
   range = null,
   source = null,
-  imeRange = null;
+  imeRange = null,
+  persistAsked = false;
 let route = '',
   version = 0,
   ready = false;
@@ -47,8 +48,18 @@ function append(type, extra = {}) {
   draft.log.push({ type, at: Math.max(Date.now(), draft.log.at(-1)?.at ?? 0), ...extra });
   persist(start);
 }
+// 請瀏覽器把草稿當成持久資料保存；不保證時，提醒學生匯出備份。
+function keepDrafts() {
+  if (persistAsked) return;
+  persistAsked = true;
+  const ask = navigator.storage?.persist?.bind(navigator.storage);
+  (ask ? ask() : Promise.resolve(false))
+    .catch(() => false)
+    .then((kept) => ($('backup-hint').hidden = kept));
+}
 function startSession() {
   if (!draft || !writing || session || route !== 'student' || document.hidden) return;
+  keepDrafts();
   session = true;
   append('start');
   focused = document.activeElement === $('essay') && document.hasFocus();
@@ -307,6 +318,39 @@ function bindTasks() {
       $('task-dialog').close();
     } catch (error) {
       notice(error.message);
+    }
+  };
+  $('resume').onclick = () => $('resume-file').click();
+  $('resume-file').onchange = async (e) => {
+    const file = e.target.files[0];
+    e.target.value = '';
+    if (!writing || !file) return;
+    let pkg;
+    try {
+      pkg = JSON.parse(await file.text());
+    } catch {
+      notice('無法讀取這個檔案，請選寫跡匯出的歷程檔（.xiezhi.json）。');
+      return;
+    }
+    const local = docs.get(pkg?.id);
+    const plan = local && Array.isArray(pkg.log) ? resumePlan(local.log, pkg.log) : 'replace';
+    if (plan === 'open') {
+      choose(local);
+      notice('這台裝置上已有這份草稿的最新版本，已直接開啟。');
+      return;
+    }
+    try {
+      const d = await resumeDraft(pkg);
+      if (plan === 'copy') {
+        d.id = crypto.randomUUID();
+        d.title = titleOf(d) + '（匯入）';
+      }
+      docs.set(d.id, d);
+      choose(d);
+      persist(0);
+      notice(plan === 'copy' ? '這台裝置上的同一份草稿內容不同，已另存一份，兩邊都保留。' : '已從歷程檔接著寫。');
+    } catch (error) {
+      notice(/完整性|示範/.test(error.message) ? error.message : '無法讀取這個歷程檔，請確認是寫跡匯出的檔案。');
     }
   };
   $('open-task').onclick = () => $('task-file').click();
